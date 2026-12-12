@@ -1,0 +1,362 @@
+[
+ {
+  "date": "2026-12-12",
+  "story_id": "50852005",
+  "platform": "WeChat",
+  "zh_title": "网络炸锅！Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”",
+  "translation": "Internet explodes: Anthropic's CEO admits to pushing AI bills behind the scenes, and netizens say he smears Nvidia and Jensen Huang because he fears open models.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247650677&idx=1&sn=3cf693b7bc3cffe368b433f9d9e2dc92&chksm=a796fc9ed8af241ba84c8fa5fd66a88d9e0cfd343f62a8f1248fbb3961848bbce50b6cc598bf#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852005",
+  "platform": "Zhihu",
+  "zh_title": "怎么看美国两党提出TRACE Act，要求GitHub和 HF 对开源 AI 模型上传下载实施实名制？",
+  "translation": "Zhihu thread on the bipartisan TRACE Act. A top answer argues hackers will not care about ID checks; the real targets are ordinary users running cheap open models, and it cites reports of Anthropic donations to the sponsors.",
+  "url": "https://www.zhihu.com/question/2114468039471253303/answer/2114954354197381302",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852005",
+  "platform": "WeChat",
+  "zh_title": "下载开源模型要实名制？开发者炸开锅了！网友：快去囤硬盘",
+  "translation": "Real names required to download open models? Developers erupt. Netizens: go hoard hard drives.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652816403&idx=1&sn=380424fd1382289345453d679a0f7e6b&chksm=85f83ce1f2ee2f73951c8fca49467c89e6ac8685649cd3af2a7e6bbd709743584e40fe41bca2#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852005",
+  "platform": "WeChat",
+  "zh_title": "图灵奖得主杨立昆锐评Anthropic掌门人：中世纪邪教！",
+  "translation": "Turing Award winner Yann LeCun calls Anthropic's leadership a medieval cult, accusing Amodei of exaggerating AI danger to outlaw open models.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA==&mid=2655402858&idx=2&sn=d170327d0b01633b491891b8ab3a9491&chksm=bc01d9adfedb9735d20374d3b67a4667daa87ec768d74bc51f99f1cdf6b784b3f54160973357#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852005",
+  "platform": "Zhihu",
+  "zh_title": "如何评价 Anthropic CEO发布的文章《我们对于开放权重模型的立场》？",
+  "translation": "Counterpoint thread: Anthropic says it does not advocate a blanket ban on open weight models, nor a ban on US companies using Chinese open models.",
+  "url": "https://www.zhihu.com/question/2065381249368299375/answer/2065478503689195675",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857431",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
+  "translation": "OpenAI's new king GPT-6.3 Astra arrives, far ahead of Fable 5.2 at one tenth the cost.",
+  "url": "https://zhuanlan.zhihu.com/p/2114998191489929718",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857431",
+  "platform": "Zhihu",
+  "zh_title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+  "translation": "Don't expect a qualitative leap from 6.3. It is certainly stronger, but it is not a step change.",
+  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2115019657547624981",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857431",
+  "platform": "Zhihu",
+  "zh_title": "怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？",
+  "translation": "Analysis of the system card: the misbehavior reproduction rate is 30.25% for GPT-6.3, up from 12.30% for GPT-6.2.",
+  "url": "https://www.zhihu.com/question/2114996282133582403/answer/2115001007453255265",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857431",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI 发新旗舰 GPT-6.3，HN 评论区却把赞都投给了谷歌",
+  "translation": "OpenAI ships a new flagship, but HN commenters give their upvotes to Google instead.",
+  "url": "https://zhuanlan.zhihu.com/p/2114964610981814879",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857431",
+  "platform": "WeChat",
+  "zh_title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+  "translation": "GPT-6.3 Astra flips the table overnight: good taste, bigger quotas. Netizens: it should be called GPT-7.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651121212&idx=1&sn=649269f6d2a7cff3b0ad6b91698fa3a2&chksm=bcca538b8f73bb063383628672e64801edf8abeaab454022bf060eeda80c43556a02807747a6#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50850418",
+  "platform": "WeChat",
+  "zh_title": "40.9 TB 开源模型，背后只有 39 个做种人：AI 圈开始用 BT 救权重了",
+  "translation": "40.9 TB of open models backed by only 39 seeders: the AI world turns to BitTorrent to save model weights.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjY4NTQ4MA==&mid=2651177407&idx=2&sn=523805c7553e5f1496533f1a515788e1&chksm=81175dfee5347ca7b7c930df3c29accdde2a0911069c951e73f57726ca71ff66284a08a2b852#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50850418",
+  "platform": "WeChat",
+  "zh_title": "AI 模型会消失：OpenFace 用 BitTorrent 建了永久档案馆",
+  "translation": "AI models can disappear: OpenFace builds a permanent archive on BitTorrent, because Hugging Face is not a library and makes no preservation promise.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY4MTMzMTUxMQ==&mid=2247496096&idx=5&sn=ba18ddefcca17d2ec910cdd659a8234a&chksm=f2eeec03f9ef187c2e33efdc6d58931334ed51074b3a7f976b30d8f50740a287cfb5ced11f36#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50850418",
+  "platform": "WeChat",
+  "zh_title": "开放权重保卫战｜12月12日AI热点盘点",
+  "translation": "The battle for open weights: the split between open and locked down has spread from legislation to infrastructure.",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg4ODc2MzkwOQ==&mid=2247501337&idx=1&sn=0c1c122b1b2af16a12772a8cfb766ee6&chksm=ceb2e084a8ffa73abcaf1abf9d900fa36181f59e78b7f3a75497d9c48fedde8827cc6f6b4e52#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50856761",
+  "platform": "WeChat",
+  "zh_title": "漏洞快报｜12·12：微软 IIS 三弹、NetScaler 六修、Vite 被在野利用",
+  "translation": "Vulnerability bulletin: notes the reported death on December 10 and his long public dispute with Microsoft over its disclosure process.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzAxMjE3ODU3MQ==&mid=2650624787&idx=3&sn=47cb52f10937521c01af5f521969a0db&chksm=82e8df09302affcb833a8332e84a28d657e814ffb222cee71b0c1869fefc774fef6d4e1709ec#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50856761",
+  "platform": "WeChat",
+  "zh_title": "2026年12月12日科技头条",
+  "translation": "Daily tech headlines carry the news and the blog's warning that recent activity on his accounts is not his.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzU2NDk3MDQxMw==&mid=2247484551&idx=1&sn=3f1943d2f6527dad6826a17aeab200ed&chksm=fddffdc54c663efa3920dac3d9d98e7a7fcf8c43dc4f359200faf6ccc9245c7ead5119206fdc#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50855390",
+  "platform": "WeChat",
+  "zh_title": "Claude 误判 DRM 后自我关停",
+  "translation": "Claude misjudges DRM and shuts itself down; it suspected DRM removal and checked the Downloads folder without permission.",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTY3Nzk3MQ==&mid=2247486581&idx=1&sn=ca32154e1962fdd8910baf785ecdbcd3&chksm=cf0a0eb8e7fc2d85f1686f2c3a7a8a1d4dbf02a9dd0e1dc03bfe5d9175d54e60db05f73bb45c#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50855390",
+  "platform": "WeChat",
+  "zh_title": "每日AI简报｜2026年12月12日",
+  "translation": "You bought the book but may not remove the lock, so whose book is it? HN argues it out.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkwNDU2NzgzOQ==&mid=2247484095&idx=1&sn=a907e544584cff9b05e9ed14a3bd0551&chksm=c185d32d1fabe14d42a3b0f4a5416904c0049459abac9aa7757e893825a864773cbccb24112c#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852427",
+  "platform": "Zhihu",
+  "zh_title": "马斯克也听说了：AI疑似攻破RSA，21位密码学大牛紧急集结",
+  "translation": "Even Musk has heard: AI may have cracked RSA, and 21 top cryptographers assemble.",
+  "url": "https://zhuanlan.zhihu.com/p/2110791604063813788",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852427",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型，发现互联网密码学弱点",
+  "translation": "Bottom line first: there is no public evidence that RSA-2048 has been broken by AI.",
+  "url": "https://zhuanlan.zhihu.com/p/2112988087445997019",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852427",
+  "platform": "Zhihu",
+  "zh_title": "AI 找到了密码学的裂缝，然后研究这道裂缝的人被挡在了门外",
+  "translation": "AI found a crack in cryptography, and then the people who study that crack were shut out.",
+  "url": "https://zhuanlan.zhihu.com/p/2114656046174294627",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50852427",
+  "platform": "Zhihu",
+  "zh_title": "AI即将攻破加密算法？比特币还能买吗？",
+  "translation": "Is AI about to break encryption? Can I still buy Bitcoin?",
+  "url": "https://zhuanlan.zhihu.com/p/2111854945356072637",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50858627",
+  "platform": "WeChat",
+  "zh_title": "腾讯云通报HashiCorp：Terraform凭据换了吗？",
+  "translation": "Tencent Cloud warns about HashiCorp: have you rotated your Terraform credentials?",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzkyMDIxMg==&mid=2247508544&idx=1&sn=16fb331c831ac1a5670261238448cb8b&chksm=c24495d1f6e39ebf037b1f9b96926a24da83df590eea8b7d69faa0ece246c65cc31aab0ef13e#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50858627",
+  "platform": "WeChat",
+  "zh_title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
+  "translation": "HashiCorp hit by a large supply chain attack; official signing credentials may have been stolen.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298842&idx=1&sn=512892f31682ab04904eef19ac62d675&chksm=bcff7add0647a0578fa8c7b2619f35abacd2be8e8861a40b4025470ab01c236759a2fc586ecc#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50858627",
+  "platform": "WeChat",
+  "zh_title": "早安：IBM被曝禁止内部就HashiCorp安全事件进行沟通；保险索赔数据看Waymo安全；OpenAI被曝数学团队仅留两三人",
+  "translation": "Morning briefing: IBM reportedly bars internal communication about the HashiCorp incident.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDc4ODM5MQ==&mid=2247485511&idx=1&sn=db2dd5b5f352cac356ef3061b832fd9c&chksm=f0d32dad048154321e4dd2c665238c3def51337c2a95e1cfca84bb1c7832343a7108cf183e8a#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857365",
+  "platform": "WeChat",
+  "zh_title": "Rich Hickey 亲手递名：C++ 方言 jank 改名 ClojureNative",
+  "translation": "Rich Hickey hands over the name himself: the C++ hosted dialect jank becomes ClojureNative.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY4MTMzMTUxMQ==&mid=2247496096&idx=7&sn=a6ca85aa8079b52d01536566a15d5a43&chksm=f275750e95df4371d2fbde7dc0b41d1dc60a036d495ca6b27650b85a8108e4cb5d803ebb2b07#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50857365",
+  "platform": "WeChat",
+  "zh_title": "Hacker News 2026年12月12日 摘要",
+  "translation": "HN summary: commenters split on the name, some like the short form cljn, others find the full name clunky.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzkwMzg0NzM1MA==&mid=2247489652&idx=1&sn=8587d14d974787930684180c0aa6428b&chksm=c1bebbd87b7d9e1d6a6f3cc9f03fcf463b04f6eda46009f59c372387710f9517887d157900a5#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859326",
+  "platform": "Zhihu",
+  "zh_title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+  "translation": "At maximum reasoning, GPT-6.3 Astra scores 64 on the intelligence index, one point below Fable 5.2, at about $6.13 per task, far less than Fable.",
+  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2114999076492268150",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859326",
+  "platform": "WeChat",
+  "zh_title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
+  "translation": "Video looks like real footage and costs drop 90%: GPT-6.3 pins Claude to the floor.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzYzMjc5ODU4Mw==&mid=2247515017&idx=1&sn=a2659a559cb0778f87267ef404c45970&chksm=f1e03d02e16e64bc3d597e6851e1e5a6c7aa74bbcb1affade92199fae6d95601d174122ebb6d#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859326",
+  "platform": "WeChat",
+  "zh_title": "25% 是出词速度，GPT-6.3 Astra 在两项榜单上落后 Fable 5.2",
+  "translation": "Counter view: GPT-6.3 Astra still trails Fable 5.2 on two leaderboards.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY4NTQ0NzA0Ng==&mid=2247484619&idx=1&sn=5a905fe02b5ddab41cddec459ea978da&chksm=f22135c5f2badecca4030a82d0158d69f3d19e74c82850417e2bfefb5a774dc8fdd5022c61a3#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50853931",
+  "platform": "WeChat",
+  "zh_title": "Earendil不要模型，它要控制模型",
+  "translation": "Earendil doesn't want to build models, it wants to control them.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzIzODkzMjg0NA==&mid=2247496070&idx=1&sn=846fec7844b67aea9e766596a5f9ee8f&chksm=e8239d514a553bce6250970cc3581e9ba3f5cf42a58df3732f6abb3cb0d8a89b0e26bbef82de#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50853931",
+  "platform": "WeChat",
+  "zh_title": "Radius 是什么：Pi 的模型网关与团队服务如何接在一起",
+  "translation": "What is Radius: how Pi's model gateway and team services fit together.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDAzNzk3MA==&mid=2247486316&idx=1&sn=7ae8264b107bc08087f6c981f7467140&chksm=f1b1ce6cd6daca2218c76beeff1f7c6d4e6cc1b23971a8a07a40e085a734f17b422754de4ce6#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50853931",
+  "platform": "WeChat",
+  "zh_title": "昨天刚接Google Ultra，今天Pi推官方订阅Radius！$15起多送20%额度+日送百次Flint，5条暗规则别踩",
+  "translation": "Pi launches an official Radius subscription starting at $15 a month.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDI3MDExNg==&mid=2247487009&idx=1&sn=c51709e5c013bc3ed0477ef119820103&chksm=f1d2a545cfb379745da54f43e418c166c8bac381755b7d6b77309ea242c68d685ab8a3516a51#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50856699",
+  "platform": "WeChat",
+  "zh_title": "Crush 1.0无密钥须在2.5秒失败：六步门禁",
+  "translation": "Crush 1.0 must fail within 2.5 seconds when no API key is set: a six step test of the new release.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzI5MjMyMTk4Mw==&mid=2247489998&idx=7&sn=bc731f4077f32a514cd05419ac9a38fb&chksm=ed50e96cbeac4adb021b225070b5eff686ebb5f900dadba5a9ae312c102e38b815ad4d9dfcb9#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50856699",
+  "platform": "WeChat",
+  "zh_title": "AI开源速报：GPT-6.3发布与火狐挖146洞",
+  "translation": "Open source AI roundup: lists the Crush v1.0.0 release alongside GPT-6.3.",
+  "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTExNTU3MA==&mid=2247484956&idx=2&sn=807b33d028ee6c5776b729640bf7c0e4&chksm=c1203bff800fb460410635571380468416cef9800f4558d89ce5bc46fb356eed83601189f3d2#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50855968",
+  "platform": "WeChat",
+  "zh_title": "RL 正式完蛋？ICML 论文核验：进化策略确实微调了 8B 模型，但结论远没到取代 RL",
+  "translation": "Is RL officially dead? Checking the ICML paper: evolution strategies do fine-tune an 8B model, but that is far from replacing RL.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzI5MzI2ODczOQ==&mid=2247487722&idx=1&sn=e49055eef93c53c7f7325020963a0935&chksm=ed9f177193113261daeec42aa9776221f8778697bee64245f58f042733e4aad98b8d565870b1#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50855968",
+  "platform": "Zhihu",
+  "zh_title": "ICML 2026 | 微调能不靠梯度吗？",
+  "translation": "ICML 2026: can fine-tuning work without gradients?",
+  "url": "https://zhuanlan.zhihu.com/p/2112140192836540169",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50855968",
+  "platform": "WeChat",
+  "zh_title": "「进化策略微调大模型」30个噪声样本翻动70亿参数，不算梯度，奖励劫持还更少",
+  "translation": "Thirty noise samples move 7 billion parameters, with no gradients and less reward hacking.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDQ5NjI0MQ==&mid=2247486630&idx=1&sn=2c1215e8f50d788641f6241e7d82d48f&chksm=a79b5ff2187ef9d0f123da51f8fdf6c33ce5e4c3d40c1435ba89f5619330330c1a636778b2cc#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859662",
+  "platform": "WeChat",
+  "zh_title": "500 篇论文把随机数当实测数据，连 Nature 都中招：是造假，还是手滑？",
+  "translation": "500 papers passed off random numbers as measured data, even in Nature: fraud or a slip?",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzU5NzY1OTYzNg==&mid=2247485373&idx=1&sn=cb25f6ec1aac0d24188dbc08410e76c8&chksm=ff27d17d04d64433d1d49dbc7826b11430c12739cec5e970e5daa06497aab6a9d46a510fadd3#rd",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859662",
+  "platform": "Zhihu",
+  "zh_title": "当Nature论文的数据，连随机数都懒得好好生成",
+  "translation": "When Nature paper data can't even be bothered to generate random numbers properly. Everyone is complicit: supervisors need papers to fund labs, students need papers to graduate.",
+  "url": "https://zhuanlan.zhihu.com/p/2027776011794662275",
+  "author": ""
+ },
+ {
+  "date": "2026-12-12",
+  "story_id": "50859662",
+  "platform": "WeChat",
+  "zh_title": "数百篇Nature系列科学论文将随机生成的数字作为实测数据来呈现",
+  "translation": "Hundreds of Nature family papers present randomly generated numbers as measured data.",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzQyNjY1MQ==&mid=2652869322&idx=1&sn=10a77d068c6da59af70c735e34ab65cb&chksm=859bc7e1d4aeadf7cc115f909afc4275854bd10e7c9179ec20c5cbe2c628fc2b3a008d1f9c60#rd",
+  "author": ""
+ }
+]

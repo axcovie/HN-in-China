@@ -1,31 +1,75 @@
 # HN in China
 
-A static website: the top Hacker News stories and AI launches, and what Zhihu and WeChat say about them, translated into English. Built with Telem Monitors (https://telem.ai).
+What the Chinese internet thinks of today's Hacker News. Built with Telem Monitors (https://telem.ai).
 
-There is no build step. The site is `index.html` plus three data files:
+Every morning a GitHub Action collects the top Hacker News stories and AI launches, searches Zhihu and WeChat through Telem, has Claude summarize and translate the reaction, and saves new data files. Netlify sees the change and redeploys the site within a minute.
 
 ```
-index.html
-data/stories.json      one row per story (title, links, heat, summary, counts)
-data/highlights.json   translated Zhihu and WeChat posts, linked to stories by story_id
-data/brief.json        the edition date
+site/                      the website Netlify serves
+  index.html
+  data/                    today's edition (rewritten every morning)
+  favicon.svg, og.png ...  icons and link preview image
+scripts/daily.py           builds each day's edition
+.github/workflows/daily.yml  runs daily.py every morning, then saves the result
+netlify.toml               tells Netlify to serve the site folder
 ```
 
-## Deploy
+## One time setup (about 20 minutes)
 
-Pick any one:
+### 1. Get an Anthropic API key
+Go to https://console.anthropic.com, open Settings > API Keys, and create a key. Add a payment method under Billing. Each daily run makes two Claude calls.
 
-- **Netlify Drop:** go to https://app.netlify.com/drop and drag this whole folder onto the page. You get a live URL in seconds.
-- **Vercel:** run `npx vercel` inside this folder and accept the defaults. Framework: "Other". No build command, output directory `.`
-- **Cloudflare Pages:** create a project, choose "Upload assets", and upload this folder.
-- **GitHub Pages:** push this folder to a repository, then go to Settings > Pages and serve from the main branch, root folder.
+### 2. Put this folder on GitHub
+Create a new repository at https://github.com/new (private is fine). On the empty repository page, click "uploading an existing file" and drag in everything from this folder, including the `.github` folder.
 
-To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening `index.html` directly from disk will not load the data, because browsers block file reads.
+On a Mac, `.github` is hidden in Finder. Press Cmd + Shift + . (period) to show hidden files before dragging. On Windows, turn on View > Show > Hidden items.
 
-## Publishing a new edition
+Check afterwards that the repository has `.github/workflows/daily.yml`. Without it nothing runs.
 
-Replace the three files in `data/` with the new ones from the pipeline (`out_stories.json`, `out_highlights.json` and `out_brief.json` from `build_data.py`, renamed), then redeploy. The page reads the files fresh on every visit, so nothing else changes.
+### 3. Add your two keys as secrets
+In the repository: Settings > Secrets and variables > Actions > New repository secret. Add:
 
-## Story fields
+| Name | Value |
+|---|---|
+| `TELEM_API_KEY` | your Telem key from https://app.telem.ai |
+| `ANTHROPIC_API_KEY` | the key from step 1 |
 
-`stories.json` rows: `id`, `section` ("Top story" or "AI launch"), `title`, `url`, `hn_url`, `points`, `comments`, `topic` (model, policy, opensource, security, aiproduct, devtools, research, science), `what`, `china_says`, `heat` (Hot, Moderate, Light, Quiet, None), `heat_score` (4 to 0), `tone`, `summary`, `zhihu_matches`, `wechat_matches`.
+Secrets are encrypted. Nobody, including you, can read them back from GitHub, and they never appear in the site or the logs.
+
+### 4. Connect Netlify
+At https://app.netlify.com choose Add new site > Import an existing project > GitHub, and pick the repository. Netlify reads `netlify.toml`, so leave the build settings as they are and click Deploy. Note your site address, for example `https://hn-in-china.netlify.app`. You can rename it or add your own domain under Site configuration > Domain management.
+
+### 5. Tell the Action your site address
+Back in GitHub: Settings > Secrets and variables > Actions > Variables tab > New repository variable. Name `SITE_URL`, value your Netlify address with no slash at the end. This makes link previews on LinkedIn, Slack and other sites show the image.
+
+### 6. Run it once by hand
+Go to the Actions tab. If GitHub asks, click to enable workflows. Choose "Daily edition" > Run workflow. A run takes 3 to 6 minutes. When it shows a green check, Netlify redeploys and the site shows a fresh edition.
+
+From then on it runs by itself every morning at 5:13 AM Pacific (6:13 AM during daylight saving time).
+
+## Changing things
+
+- **Run time:** edit the `cron` line in `.github/workflows/daily.yml`. It is in UTC.
+- **Number of stories:** `TOP_N` and `LAUNCH_N` near the top of `scripts/daily.py`.
+- **Claude model:** add a repository variable `CLAUDE_MODEL` (default `claude-sonnet-5-5`).
+- **Which stories appear:** a story is shown only if at least two Zhihu or WeChat posts are about that specific story, and the reaction is more than mentions in daily Hacker News roundups.
+
+## If something goes wrong
+
+- **Red X in Actions:** open the run and read the "Build today's edition" step. If the script fails, it writes nothing, so yesterday's edition stays online.
+- **"Every Telem call failed":** the Telem key is wrong or out of credits. Check https://app.telem.ai.
+- **"Missing ANTHROPIC_API_KEY" or 401 errors:** recheck the secret names in step 3. They must match exactly.
+- **Push refused (403):** Settings > Actions > General > Workflow permissions > choose "Read and write permissions".
+- **Site did not change:** in Netlify, check Deploys. Each morning's commit, "Daily edition YYYY-MM-DD", should trigger one.
+
+## Costs
+
+Each run makes about 90 Telem searches (two Zhihu providers and one WeChat provider) and two Claude calls. See your usage at https://app.telem.ai and https://console.anthropic.com. GitHub Actions and Netlify's free plans cover the rest.
+
+## Running it on your own computer
+
+```
+export TELEM_API_KEY=...  ANTHROPIC_API_KEY=...
+python3 scripts/daily.py
+cd site && python3 -m http.server   # then open http://localhost:8000
+```

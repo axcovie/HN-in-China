@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the Chinese internet thinks of today's Hacker News</title>
+<meta name="claude:search" content="A daily news site that shows how people on Zhihu and WeChat react to the top Hacker News stories and AI launches, with English translations of Chinese posts. Each story gets a card with a topic illustration, a plain summary, China's take and links to original posts. Similar to a news digest or media monitor.">
+<meta name="description" content="Every day: the top Hacker News stories and AI launches, and what Zhihu and WeChat are saying about them, translated into English.">
+<link rel="artifact-thumbnail" href="og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FF6600">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HN in China">
+<meta property="og:title" content="What the Chinese internet thinks of today's Hacker News">
+<meta property="og:description" content="Top Hacker News stories and AI launches, with reactions from Zhihu and WeChat translated into English.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What the Chinese internet thinks of today's Hacker News. Built with Telem Monitors.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What the Chinese internet thinks of today's Hacker News">
+<meta name="twitter:description" content="Top Hacker News stories and AI launches, with reactions from Zhihu and WeChat translated into English.">
+<meta name="twitter:image" content="og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--panel:light-dark(#f6f7f8,#151d20);--line:light-dark(#e3e6ea,#26323a);--ink:light-dark(#14161a,#eef1f3);--muted:light-dark(#5b6470,#9aa6b0);
+  --hot:#E03131;--mod:#F76707;--light:#FAB005;--quiet:#ADB5BD;--none:#CED4DA;--zh:#1C6DD0;--wx:#2F9E44;--hn:#FF6600;--serif:"Libre Caslon Text",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;white-space:nowrap}
+.brand svg{width:30px;height:30px;flex:none}
+.nav nav{display:flex;gap:18px;margin-left:auto;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--ink)}
+@media (max-width:640px){.nav nav{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="20" height="15" x="1" y="3" rx="4" fill="#FF6600"/><rect width="20" height="15" x="9" y="12" rx="4" fill="#1C6DD0"/><text x="19" y="23.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" font-family="sans-serif">中</text></svg>HN in China</a>
+    <nav><a href="#stories">Stories</a><a href="#gap">HN vs China</a><a href="#about">About</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{background:linear-gradient(135deg,color-mix(in srgb,var(--hn) 16%,var(--bg)),color-mix(in srgb,var(--hot) 10%,var(--bg)) 55%,color-mix(in srgb,var(--zh) 14%,var(--bg)));border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18);margin-bottom:22px;transition:transform .15s}
+.badge:hover{transform:translateX(3px)}
+.badge span{transition:transform .15s}.badge:hover span{transform:translateX(3px)}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.05}
+.hero p.lede{font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);line-height:1.45;margin:20px 0 0;max-width:60ch}
+.updated{margin-top:18px;font-size:14px;color:var(--muted)}
+.heroart{width:min(240px,26vw);height:auto}
+@media (max-width:720px){.hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:36px}.heroart{display:none}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <a class="badge" href="https://telem.ai" target="_blank" rel="noopener">Built with Telem Monitors <span aria-hidden="true">→</span></a>
+      <h1>What the Chinese internet thinks of today's Hacker News</h1>
+      <p class="lede">Every day, this site takes the top Hacker News stories and AI launches, finds what people are saying about them on China's biggest platforms, Zhihu and WeChat, and translates the highlights into English.</p>
+      <p class="updated">Updated <span id="date">today</span></p>
+    </div>
+    <svg class="heroart" viewBox="0 0 150 150" role="img" aria-label="Two speech bubbles, one for Hacker News and one for Chinese platforms">
+      <circle cx="75" cy="75" r="72" fill="#FF6600" opacity=".12"/>
+      <rect x="14" y="26" width="76" height="54" rx="12" fill="#FF6600"/><path d="M30 80 L26 98 L46 80 Z" fill="#FF6600"/>
+      <text x="52" y="62" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="sans-serif">Y</text>
+      <rect x="60" y="66" width="78" height="54" rx="12" fill="#1C6DD0"/><path d="M118 120 L124 138 L104 120 Z" fill="#1C6DD0"/>
+      <text x="99" y="102" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="sans-serif">中</text>
+      <circle cx="120" cy="30" r="5" fill="#E03131"/><circle cx="134" cy="44" r="3" fill="#FAB005"/><circle cx="20" cy="120" r="4" fill="#2F9E44"/>
+    </svg>
+  </div>
+</section>
+
+<style>
+.sec{padding:48px 0}
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}
+.sec h2{font-size:clamp(26px,3.4vw,36px)}
+.note{color:var(--muted);margin:8px 0 0;max-width:70ch}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel)}
+.seg button{background:transparent;border:0;padding:10px 16px;min-height:44px;font:inherit;font-size:14px;color:var(--muted);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg);font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--zh);outline-offset:-2px}
+.cards{display:flex;flex-direction:column;gap:20px;container-type:inline-size}
+.card{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:24px;border:1px solid var(--line);border-left:6px solid var(--heat);border-radius:12px;background:var(--panel)}
+.card>svg{width:120px;height:120px}
+@container (max-width:560px){.card{grid-template-columns:1fr;gap:14px;padding:18px}.card>svg{width:64px;height:64px}}
+.body{display:flex;flex-direction:column;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border-radius:999px;padding:3px 11px;font-size:13px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.chip.heat{background:var(--heat);color:#fff;font-weight:600}.chip.heat.dk{color:#212529}
+.st{font-family:var(--serif);font-size:clamp(20px,2.4vw,24px);line-height:1.25;text-decoration:none}
+.st:hover{text-decoration:underline}
+.what{margin:0}
+.take{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--heat) 13%,var(--bg));border:1px solid color-mix(in srgb,var(--heat) 40%,transparent)}
+.take svg{flex:none;width:22px;height:22px;margin-top:2px}
+.take b{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.take p{margin:2px 0 0;font-weight:600;line-height:1.45}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--muted)}
+.stats>span{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px}
+.hnb{display:inline-grid;place-items:center;flex:none;width:18px;height:18px;border-radius:4px;background:var(--hn);color:#fff;font-weight:700;font-size:11px;line-height:1}
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 10px 2px 3px;font-size:13px;font-weight:600;color:#fff;white-space:nowrap;vertical-align:middle}
+.pill i{font-style:normal;display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:rgba(255,255,255,.25);font-size:11px}
+.pill.zh{background:var(--zh)}.pill.wx{background:var(--wx)}
+details.more summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:var(--bg)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:focus-visible{outline:2px solid var(--zh)}
+details.more[open] summary{margin-bottom:14px}
+.sum{margin:0 0 16px;color:var(--muted)}
+.quotes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.quote{position:relative;padding:14px 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.quote::before{content:"\201C";position:absolute;top:-4px;right:12px;font-family:var(--serif);font-size:46px;line-height:1;color:color-mix(in srgb,var(--ink) 15%,transparent)}
+.quote .pill{align-self:flex-start}
+.zhl{font-size:14px;color:var(--muted);text-decoration:none}
+.zhl:hover{text-decoration:underline}
+.empty,.err{color:var(--muted)}
+.skel{height:180px;border-radius:12px;background:linear-gradient(90deg,var(--panel),color-mix(in srgb,var(--panel) 60%,var(--line)),var(--panel));background-size:200% 100%;animation:sh 1.4s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+</style>
+<main>
+<section class="sec" id="stories">
+  <div class="wrap">
+    <div class="sechead">
+      <div>
+        <h2>Story by story</h2>
+        <p class="note">What happened, how China is reacting, and real posts translated into English. Open "See Chinese posts" on any story for details and links to the originals.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Show">
+        <button type="button" class="on" data-sec="" aria-pressed="true">All</button>
+        <button type="button" data-sec="Top story" aria-pressed="false">Top stories</button>
+        <button type="button" data-sec="AI launch" aria-pressed="false">AI launches</button>
+      </div>
+    </div>
+    <div class="cards" id="cards"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  </div>
+</section>
+
+<style>
+.gapbox{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:24px}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--muted);margin:16px 0 20px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.gap{display:flex;flex-direction:column;gap:14px}
+.grow .t{text-align:center;font-weight:600;font-size:14px;margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars{display:grid;grid-template-columns:minmax(0,1fr) 2px minmax(0,1fr);align-items:center;gap:6px}
+.bars .mid{height:22px;background:var(--line)}
+.side{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.side.l{flex-direction:row-reverse}
+.bar{height:16px;border-radius:3px;display:flex;overflow:hidden}
+.bar i{display:block;height:100%}
+</style>
+<section class="sec" id="gap" style="padding-top:8px">
+  <div class="wrap">
+    <div class="gapbox">
+      <h2>Who cares more: Hacker News or China?</h2>
+      <p class="note">Left: upvotes on Hacker News. Right: posts found on Zhihu and WeChat. A long right bar with a short left bar means China cares more than HN readers do.</p>
+      <div class="key"><span><span class="dot" style="background:var(--hn)"></span>HN points</span><span><span class="dot" style="background:var(--zh)"></span>Zhihu posts</span><span><span class="dot" style="background:var(--wx)"></span>WeChat posts</span></div>
+      <div class="gap" id="gapchart"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.about{background:var(--panel);border-top:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;padding-top:44px;padding-bottom:44px}
+.about h3{font-family:var(--serif);font-weight:400;font-size:20px;margin:0 0 8px}
+.about p{margin:0;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:22px;font-size:14px;color:var(--muted)}
+footer a{color:var(--ink)}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div><h3>Where stories come from</h3><p>The Hacker News front page, plus Show HN and Launch HN posts about AI from the last 36 hours.</p></div>
+    <div><h3>How reactions are found</h3><p>Chinese and English search terms for each story go through Telem Monitors to Zhihu and WeChat. Results are filtered to posts that mention the story.</p></div>
+    <div><h3>What to keep in mind</h3><p>Heat ratings, summaries and translations are editorial judgments. Post counts can include older posts when a topic has run for weeks. Illustrations are drawn per topic, not photos from the stories.</p></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span>Data refreshed daily. Last update: <span id="date2">today</span></span>
+    <span><a href="https://telem.ai" target="_blank" rel="noopener">Built with Telem Monitors →</a></span>
+  </div>
+</footer>
+
+<script>
+{
+const HEAT = {Hot: 'var(--hot)', Moderate: 'var(--mod)', Light: 'var(--light)', Quiet: 'var(--quiet)', None: 'var(--none)'};
+const HEATLABEL = {Hot: 'Hot', Moderate: 'Moderate', Light: 'Light', Quiet: 'Quiet', None: 'No coverage'};
+const TOPIC = {model: ['AI model', '#5F3DC4'], policy: ['Policy and rights', '#1971C2'], opensource: ['Open source', '#0C8599'],
+  security: ['Security', '#364FC7'], aiproduct: ['AI product', '#9C36B5'], devtools: ['Developer tools', '#2B8A3E'],
+  research: ['Research', '#1098AD'], science: ['Science', '#5C940D']};
+const NS = 'http://www.w3.org/2000/svg';
+const fmt = (n) => Number(n).toLocaleString('en-US');
+const safeUrl = (u) => typeof u === 'string' && /^https?:\/\//.test(u) ? u : null;
+const cleanTitle = (t) => String(t).replace(/^(Show|Launch) HN: /, '');
+const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const link = (cls, text, url) => { const u = safeUrl(url); const e = mk(u ? 'a' : 'span', cls, text); if (u) { e.href = u; e.target = '_blank'; e.rel = 'noopener'; } return e; };
+let stories = [], highlights = [], sec = '';
+
+function art(topic) {
+  const [label, color] = TOPIC[topic] || TOPIC.aiproduct;
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 120 120'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', label + ' illustration');
+  const add = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); svg.append(n); return n; };
+  add('rect', {width: 120, height: 120, rx: 26, fill: color});
+  add('circle', {cx: 98, cy: 22, r: 30, fill: '#fff', opacity: .1});
+  add('circle', {cx: 16, cy: 106, r: 24, fill: '#fff', opacity: .08});
+  const S = {fill: 'none', stroke: '#fff', 'stroke-width': 4.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'};
+  const W = {fill: '#fff'};
+  if (topic === 'model') {
+    add('rect', {x: 38, y: 38, width: 44, height: 44, rx: 8, ...S});
+    for (const p of [48, 60, 72]) add('path', {d: `M${p} 38v-10M${p} 82v10M38 ${p}h-10M82 ${p}h10`, ...S});
+    add('circle', {cx: 52, cy: 54, r: 4, ...W}); add('circle', {cx: 68, cy: 54, r: 4, ...W}); add('circle', {cx: 60, cy: 68, r: 4, ...W});
+    add('path', {d: 'M52 54L68 54L60 68Z', fill: 'none', stroke: '#fff', 'stroke-width': 2});
+  } else if (topic === 'policy') {
+    add('path', {d: 'M60 28v58M42 88h36M30 42h60', ...S}); add('circle', {cx: 60, cy: 28, r: 4, ...W});
+    add('path', {d: 'M30 42l-11 22M30 42l11 22M90 42l-11 22M90 42l11 22', fill: 'none', stroke: '#fff', 'stroke-width': 3});
+    add('path', {d: 'M17 64h26a13 9 0 0 1-26 0z', ...W}); add('path', {d: 'M77 64h26a13 9 0 0 1-26 0z', ...W});
+  } else if (topic === 'opensource') {
+    const pts = [[60, 60], [30, 34], [92, 32], [26, 88], [94, 86], [60, 24], [60, 98]];
+    for (const [x, y] of pts.slice(1)) add('path', {d: `M60 60L${x} ${y}`, fill: 'none', stroke: '#fff', 'stroke-width': 3, opacity: .8});
+    add('path', {d: 'M30 34L60 24L92 32M26 88L60 98L94 86', fill: 'none', stroke: '#fff', 'stroke-width': 2, opacity: .5});
+    pts.forEach(([x, y], i) => add('circle', {cx: x, cy: y, r: i ? 7 : 13, ...W}));
+    add('path', {d: 'M60 53v14M54 61l6 6 6-6', fill: 'none', stroke: TOPIC.opensource[1], 'stroke-width': 3.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'});
+  } else if (topic === 'security') {
+    add('path', {d: 'M60 24L90 35V60Q90 84 60 96Q30 84 30 60V35Z', ...S});
+    add('circle', {cx: 60, cy: 56, r: 8, ...W}); add('rect', {x: 56, y: 60, width: 8, height: 16, rx: 2, ...W});
+  } else if (topic === 'devtools') {
+    add('rect', {x: 22, y: 30, width: 76, height: 60, rx: 8, ...S}); add('path', {d: 'M22 44h76', ...S});
+    add('circle', {cx: 31, cy: 37, r: 2.5, ...W}); add('circle', {cx: 39, cy: 37, r: 2.5, ...W}); add('circle', {cx: 47, cy: 37, r: 2.5, ...W});
+    add('path', {d: 'M36 58l10 8-10 8M54 76h18', ...S});
+  } else if (topic === 'research') {
+    add('rect', {x: 34, y: 22, width: 52, height: 76, rx: 6, ...S});
+    add('path', {d: 'M44 34h32M44 42h22', fill: 'none', stroke: '#fff', 'stroke-width': 3, 'stroke-linecap': 'round', opacity: .8});
+    add('path', {d: 'M42 84l10-16 8 6 10-20 8 8', ...S});
+  } else if (topic === 'science') {
+    add('path', {d: 'M50 24h20M54 24v26L34 86q-3 8 6 8h40q9 0 6-8L66 50V24', ...S});
+    add('path', {d: 'M44 72h32l8 14q2 4-3 4H39q-5 0-3-4z', fill: '#fff', opacity: .45});
+    add('circle', {cx: 56, cy: 80, r: 3, ...W}); add('circle', {cx: 66, cy: 74, r: 2.5, ...W}); add('circle', {cx: 62, cy: 60, r: 2, ...W});
+  } else {
+    add('path', {d: 'M60 20q18 16 14 46H46q-4-30 14-46z', ...S}); add('circle', {cx: 60, cy: 44, r: 6, ...W});
+    add('path', {d: 'M46 58l-10 12 12 0M74 58l10 12-12 0', ...S});
+    add('path', {d: 'M52 76q8 18 8 22q0-4 8-22', fill: '#fff', opacity: .55});
+    add('path', {d: 'M92 28l3 7 7 3-7 3-3 7-3-7-7-3 7-3z', ...W}); add('path', {d: 'M26 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z', ...W});
+  }
+  return svg;
+}
+function pill(platform) {
+  const zh = platform === 'Zhihu';
+  const p = mk('span', 'pill ' + (zh ? 'zh' : 'wx')); p.append(mk('i', null, zh ? '知' : '微'), zh ? 'Zhihu' : 'WeChat'); return p;
+}
+const visible = () => stories.filter((r) => !sec || r.section === sec);
+
+function drawCards() {
+  const el = document.getElementById('cards'); el.replaceChildren();
+  const rows = visible().sort((a, b) => Number(b.heat_score) - Number(a.heat_score) || Number(b.points) - Number(a.points));
+  if (!rows.length) { el.append(mk('p', 'empty', 'No stories in this view.')); return; }
+  const hl = highlights;
+  for (const r of rows) {
+    const card = mk('article', 'card'); card.id = 'story-' + r.id; card.style.setProperty('--heat', HEAT[r.heat] || HEAT.None);
+    card.append(art(r.topic));
+    const body = mk('div', 'body');
+    const chips = mk('div', 'chips');
+    chips.append(mk('span', 'chip heat' + (['Light', 'Quiet', 'None'].includes(r.heat) ? ' dk' : ''), (HEATLABEL[r.heat] || r.heat) + ' in China'),
+      mk('span', 'chip', (TOPIC[r.topic] || TOPIC.aiproduct)[0]));
+    if (r.section === 'AI launch') chips.append(mk('span', 'chip', 'AI launch'));
+    const take = mk('div', 'take');
+    const ic = document.createElementNS(NS, 'svg'); ic.setAttribute('viewBox', '0 0 22 22'); ic.setAttribute('aria-hidden', 'true');
+    const icp = document.createElementNS(NS, 'path'); icp.setAttribute('d', 'M3 4h16v10H9l-5 4v-4H3z'); icp.setAttribute('fill', HEAT[r.heat] || HEAT.None); ic.append(icp);
+    const tk = mk('div'); tk.append(mk('b', null, "China's take"), mk('p', null, r.china_says)); take.append(ic, tk);
+    const stats = mk('div', 'stats');
+    const hn = mk('span'); hn.append(mk('span', 'hnb', 'Y'), `${fmt(r.points)} points, ${fmt(r.comments)} comments`);
+    if (safeUrl(r.hn_url)) hn.append(' · ', link(null, 'Open HN thread', r.hn_url));
+    const cn = mk('span'); cn.append(pill('Zhihu'), mk('span', null, fmt(r.zhihu_matches)), pill('WeChat'), mk('span', null, fmt(r.wechat_matches)));
+    stats.append(hn, cn);
+    body.append(chips, link('st', cleanTitle(r.title), r.url), mk('p', 'what', r.what), take, stats);
+    const mine = hl.filter((x) => String(x.story_id) === String(r.id));
+    const more = mk('details', 'more');
+    const closedLabel = mine.length ? `See Chinese posts (${mine.length})` : 'Read the full reaction';
+    const openLabel = mine.length ? `Hide Chinese posts (${mine.length})` : 'Hide the full reaction';
+    const sm = mk('summary', null, closedLabel);
+    more.addEventListener('toggle', () => { sm.textContent = more.open ? openLabel : closedLabel; });
+    more.append(sm, mk('p', 'sum', r.summary));
+    if (mine.length) {
+      const ul = mk('ul', 'quotes');
+      for (const x of mine) {
+        const li = mk('li', 'quote');
+        const zh = link('zhl', x.zh_title + (safeUrl(x.url) ? '  ↗' : ''), x.url); zh.lang = 'zh-CN';
+        li.append(pill(x.platform), mk('span', null, x.translation), zh); ul.append(li);
+      }
+      more.append(ul);
+    }
+    body.append(more); card.append(body); el.append(card);
+  }
+}
+
+function drawGap() {
+  const el = document.getElementById('gapchart'); el.replaceChildren();
+  const rows = visible().map((s) => ({...s, p: Number(s.points), z: Number(s.zhihu_matches), w: Number(s.wechat_matches)})).sort((a, b) => b.p - a.p);
+  if (!rows.length) { el.append(mk('p', 'empty', 'No stories in this view.')); return; }
+  const maxP = Math.max(...rows.map((r) => r.p), 1), maxC = Math.max(...rows.map((r) => r.z + r.w), 1);
+  for (const r of rows) {
+    const row = mk('div', 'grow');
+    const t = mk('div', 't', cleanTitle(r.title)); t.title = cleanTitle(r.title);
+    const bars = mk('div', 'bars');
+    const l = mk('div', 'side l'); const lb = mk('div', 'bar'); lb.style.width = (r.p / maxP * 82) + '%';
+    const li = mk('i'); li.style.cssText = 'width:100%;background:var(--hn)'; lb.append(li); l.append(lb, mk('span', null, fmt(r.p)));
+    const rt = mk('div', 'side'); const rb = mk('div', 'bar'); const tot = r.z + r.w; rb.style.width = (tot / maxC * 82) + '%';
+    if (tot) { const zi = mk('i'); zi.style.cssText = `width:${r.z / tot * 100}%;background:var(--zh)`; const wi = mk('i'); wi.style.cssText = `width:${r.w / tot * 100}%;background:var(--wx)`; rb.append(zi, wi); }
+    rt.append(rb, mk('span', null, fmt(tot)));
+    rt.title = `${r.z} Zhihu and ${r.w} WeChat posts`;
+    bars.append(l, mk('div', 'mid'), rt);
+    row.append(t, bars); el.append(row);
+  }
+}
+
+document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+  sec = b.dataset.sec;
+  document.querySelectorAll('.seg button').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  drawCards(); drawGap();
+}));
+window.addEventListener('beforeprint', () => document.querySelectorAll('details.more').forEach((d) => { d.open = true; }));
+
+const get = (f) => fetch('data/' + f, {cache: 'no-cache'}).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
+Promise.all([get('stories.json'), get('highlights.json'), get('brief.json')]).then(([s, h, b]) => {
+  stories = s.filter((r) => r.heat !== 'None'); highlights = h;
+  if (b && b[0] && b[0].date) {
+    const [y, m, d] = b[0].date.split('-').map(Number);
+    const txt = new Date(y, m - 1, d).toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'});
+    document.getElementById('date').textContent = txt; document.getElementById('date2').textContent = txt;
+  }
+  drawCards(); drawGap();
+}).catch(() => {
+  const el = document.getElementById('cards'); el.replaceChildren(mk('p', 'err', 'The stories could not be loaded. If you opened this file directly from your computer, serve the folder with a web server instead (see README).'));
+});
+}
+</script>
+</body>
+</html>
