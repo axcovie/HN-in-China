@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """
-Daily edition builder for "What the Chinese internet thinks of today's Hacker News".
+Weekly edition builder for "What the Chinese internet thinks of this week's Hacker News".
+
+(The file keeps its original name so the GitHub workflow path stays the same.)
 
 Steps:
-  1. Collect today's top Hacker News stories and AI launches (HN Algolia API, no key needed).
+  1. Collect the past week's top Hacker News stories and AI launches (HN Algolia API, no key needed).
   2. Ask Claude for Chinese search terms and story-specific matching rules.
   3. Search Zhihu and WeChat through Telem (TELEM_API_KEY).
   4. Keep only posts that are about each specific story.
   5. Ask Claude to rate the reaction, summarize it and translate the best posts.
   6. Write site/data/stories.json, highlights.json and brief.json.
 
-If any step fails, nothing is written, so yesterday's edition stays online.
+If any step fails, nothing is written, so last week's edition stays online.
 
 Environment:
   TELEM_API_KEY      required
@@ -31,7 +33,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 DATA = SITE / "data"
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
-TOP_N, LAUNCH_N = 15, 5
+DAYS = 7  # how far back to look
+TOP_N, LAUNCH_N = 40, 5
 PROVIDERS = {"socialdatax_zhihu": "zhihu", "tikhub_zhihu": "zhihu", "socialdatax_wechat": "wechat"}
 HEAT_SCORE = {"Hot": 4, "Moderate": 3, "Light": 2, "Quiet": 1, "None": 0}
 TOPICS = ["model", "policy", "opensource", "security", "aiproduct", "devtools", "research", "science"]
@@ -52,12 +55,12 @@ def http_json(url, body=None, headers=None, timeout=120):
 # 1. Hacker News ---------------------------------------------------------------
 def collect_hn():
     A = "https://hn.algolia.com/api/v1/"
-    fp = http_json(A + "search?tags=front_page&hitsPerPage=40")["hits"]
-    fp.sort(key=lambda h: -(h.get("points") or 0))
-    since = int(time.time()) - 36 * 3600
+    since = int(time.time()) - DAYS * 86400
+    top = http_json(A + f"search?tags=story&numericFilters=created_at_i>{since},points>100&hitsPerPage=1000")["hits"]
+    top.sort(key=lambda h: -(h.get("points") or 0))
     launches = []
     for tag in ("show_hn", "launch_hn"):
-        hits = http_json(A + f"search?tags={tag}&numericFilters=created_at_i>{since},points>5&hitsPerPage=100")["hits"]
+        hits = http_json(A + f"search?tags={tag}&numericFilters=created_at_i>{since},points>5&hitsPerPage=1000")["hits"]
         launches += [h for h in hits if AI_RX.search(h.get("title") or "")]
     launches.sort(key=lambda h: -(h.get("points") or 0))
 
@@ -68,7 +71,7 @@ def collect_hn():
                 "hn_url": f"https://news.ycombinator.com/item?id={hid}",
                 "points": h.get("points") or 0, "comments": h.get("num_comments") or 0}
 
-    stories = [norm(h, "top") for h in fp[:TOP_N]]
+    stories = [norm(h, "top") for h in top[:TOP_N]]
     seen = {s["id"] for s in stories}
     for h in launches:
         if sum(s["kind"] == "ai_launch" for s in stories) >= LAUNCH_N:
@@ -108,8 +111,8 @@ def parse_json(text):
 PLAN_PROMPT = """You help monitor how the Chinese internet reacts to Hacker News stories.
 
 For each story below, write:
-- "queries": 1 or 2 search terms as Chinese users would phrase them on Zhihu and WeChat (Chinese keywords plus product or people names in English, for example "Anthropic TRACE法案 开源" or "GPT-6.3 Astra"). Keep the total to about 30 queries.
-- "rule": a strict matching rule so only posts about THIS specific story count. Format {{"all": [[terms], [terms]], "not": [terms]}}. A post counts only if it contains at least one term from every group in "all" and none from "not" (case insensitive). Use the story's distinctive names plus a second group about today's specific event (for a release: the version number; for news: the event word, such as 去世 for a death). Do not use terms that are substrings of the story's own names in "not".
+- "queries": 1 or 2 search terms as Chinese users would phrase them on Zhihu and WeChat (Chinese keywords plus product or people names in English, for example "Anthropic TRACE法案 开源" or "GPT-6.3 Astra"). Keep the total to about 60 queries.
+- "rule": a strict matching rule so only posts about THIS specific story count. Format {{"all": [[terms], [terms]], "not": [terms]}}. A post counts only if it contains at least one term from every group in "all" and none from "not" (case insensitive). Use the story's distinctive names plus a second group about the specific event (for a release: the version number; for news: the event word, such as 去世 for a death). Do not use terms that are substrings of the story's own names in "not".
 
 Return only JSON: {{"stories": {{"<id>": {{"queries": [...], "rule": {{...}}}}}}}}
 
@@ -117,9 +120,9 @@ Stories:
 {stories}
 """
 
-DIGEST_PROMPT = """You write a daily English briefing on how the Chinese internet (Zhihu and WeChat) reacts to today's Hacker News stories. Readers include non-technical people.
+DIGEST_PROMPT = """You write a weekly English briefing on how the Chinese internet (Zhihu and WeChat) reacts to this week's top Hacker News stories. Readers include non-technical people.
 
-Below are today's stories, each with the Chinese posts found about it. Each post has an index "i".
+Below are this week's stories, each with the Chinese posts found about it. Each post has an index "i".
 
 Return only JSON in this shape:
 {{
@@ -137,7 +140,7 @@ Return only JSON in this shape:
  }}
 }}
 
-Heat is how much the Chinese internet reacts to this specific story today: Hot = many dedicated posts and threads; Moderate = several dedicated posts; Light = a few posts; Quiet = only mentions in daily Hacker News roundups; None = nothing found.
+Heat is how much the Chinese internet reacts to this specific story this week: Hot = many dedicated posts and threads; Moderate = several dedicated posts; Light = a few posts; Quiet = only mentions in daily Hacker News roundups; None = nothing found.
 Give 2 to 5 highlights for Hot, Moderate and Light stories, choosing varied viewpoints including any counterpoint. Only use posts that are about this specific story.
 Writing rules: plain English; neutral and evenhanded, describe reactions without taking sides; attribute claims to posts; never use em dashes or en dashes (use commas, colons or separate sentences); never copy more than a short phrase of any post; for sensitive news (deaths, allegations against named people or institutions) stay factual and do not name private individuals or institutions accused of misconduct.
 
@@ -227,7 +230,7 @@ def build(stories, matched, digest, date, collected_at, counts):
             hls.append({"date": date, "story_id": s["id"], "platform": "Zhihu" if p["platform"] == "zhihu" else "WeChat",
                         "zh_title": p["title"], "translation": en, "url": p["url"], "author": ""})
     if not rows:
-        raise RuntimeError("No story had enough Chinese reaction today; keeping yesterday's edition.")
+        raise RuntimeError("No story had enough Chinese reaction this week; keeping last week's edition.")
     brief = [{"date": date, "collected_at": collected_at, "stories": len(rows)}]
     return rows, hls, brief
 
@@ -265,7 +268,7 @@ def main():
     log(f"HN: {len(stories)} stories")
 
     listing = "\n".join(f'{s["id"]} | {s["title"]} | {s["url"]}' for s in stories)
-    plan = ask_claude(PLAN_PROMPT.format(stories=listing), max_tokens=8000).get("stories", {})
+    plan = ask_claude(PLAN_PROMPT.format(stories=listing), max_tokens=16000).get("stories", {})
     plan = {sid: v for sid, v in plan.items() if any(s["id"] == sid for s in stories)}
     log(f"Plan: {sum(len(v.get('queries', [])) for v in plan.values())} queries")
 
@@ -282,9 +285,11 @@ def main():
         mixed = [p for pair in zip(zh, wx) for p in pair] + zh[len(wx):] + wx[len(zh):]
         posts = mixed[:25]  # mix both platforms, then cap what Claude reads
         matched[s["id"]] = posts
+        if len(posts) < 2:
+            continue  # build() never shows these, so do not spend tokens on them
         payload.append({"id": s["id"], "title": s["title"], "url": s["url"], "kind": s["kind"],
                         "posts": [{"i": i, "platform": p["platform"], "title": p["title"], "summary": p["summary"][:220]} for i, p in enumerate(posts)]})
-    digest = ask_claude(DIGEST_PROMPT.format(topics=TOPICS, data=json.dumps(payload, ensure_ascii=False)), max_tokens=20000)
+    digest = ask_claude(DIGEST_PROMPT.format(topics=TOPICS, data=json.dumps(payload, ensure_ascii=False)), max_tokens=32000)
 
     rows, hls, brief = build(stories, matched, digest, date, collected_at, counts)
     rows, hls = no_dashes(rows), no_dashes(hls)
