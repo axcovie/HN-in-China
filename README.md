@@ -1,23 +1,25 @@
 # HN in China
 
-What the Chinese internet thinks of today's Hacker News. Built with Telem Monitors (https://telem.ai).
+What the Chinese internet thinks of this week's Hacker News. Built with Telem Monitors (https://telem.ai).
 
-Every morning a GitHub Action collects the top Hacker News stories and AI launches, searches Zhihu and WeChat through Telem, has Claude summarize and translate the reaction, and saves new data files. Netlify sees the change and redeploys the site within a minute.
+Every Monday morning a GitHub Action collects the top Hacker News stories and AI launches of the past seven days, searches Zhihu and WeChat through Telem, has Claude summarize and translate the reaction, and saves new data files. Netlify sees the change and redeploys the site within a minute.
 
 ```
 site/                      the website Netlify serves
   index.html
-  data/                    today's edition (rewritten every morning)
+  data/                    this week's edition (rewritten every Monday)
   favicon.svg, og.png ...  icons and link preview image
-scripts/daily.py           builds each day's edition
-.github/workflows/daily.yml  runs daily.py every morning, then saves the result
+scripts/daily.py           builds each week's edition
+.github/workflows/daily.yml  runs daily.py every Monday, then saves the result
 netlify.toml               tells Netlify to serve the site folder
 ```
+
+The two files named `daily` now run weekly. They keep their names so that uploading this folder over an older copy replaces the daily job instead of adding a second one.
 
 ## One time setup (about 20 minutes)
 
 ### 1. Get an Anthropic API key
-Go to https://console.anthropic.com, open Settings > API Keys, and create a key. Add a payment method under Billing. Each daily run makes two Claude calls.
+Go to https://console.anthropic.com, open Settings > API Keys, and create a key. Add a payment method under Billing. Each weekly run makes two Claude calls.
 
 ### 2. Put this folder on GitHub
 Create a new repository at https://github.com/new (private is fine). On the empty repository page, click "uploading an existing file" and drag in everything from this folder, including the `.github` folder.
@@ -40,31 +42,32 @@ Secrets are encrypted. Nobody, including you, can read them back from GitHub, an
 At https://app.netlify.com choose Add new site > Import an existing project > GitHub, and pick the repository. Netlify reads `netlify.toml`, so leave the build settings as they are and click Deploy. Note your site address, for example `https://hn-in-china.netlify.app`. You can rename it or add your own domain under Site configuration > Domain management.
 
 ### 5. Tell the Action your site address
-Back in GitHub: Settings > Secrets and variables > Actions > Variables tab > New repository variable. Name `SITE_URL`, value your Netlify address with no slash at the end. This makes link previews on LinkedIn, Slack and other sites show the image.
+Back in GitHub: Settings > Secrets and variables > Actions > Variables tab > New repository variable. Name `SITE_URL`, value your Netlify address with no slash at the end. Link previews on LinkedIn, Slack and other sites need a full image address. Netlify fills it in by itself on each deploy; set this if you host the site elsewhere or want to fix it to one domain.
 
 ### 6. Run it once by hand
-Go to the Actions tab. If GitHub asks, click to enable workflows. Choose "Daily edition" > Run workflow. A run takes 3 to 6 minutes. When it shows a green check, Netlify redeploys and the site shows a fresh edition.
+Go to the Actions tab. If GitHub asks, click to enable workflows. Choose "Weekly edition" > Run workflow. A run takes a few minutes. When it shows a green check, Netlify redeploys and the site shows a fresh edition.
 
-From then on it runs by itself every morning at 5:13 AM Pacific (6:13 AM during daylight saving time).
+From then on it runs by itself every Monday at 5:13 AM Pacific (6:13 AM during daylight saving time).
 
 ## Changing things
 
-- **Run time:** edit the `cron` line in `.github/workflows/daily.yml`. It is in UTC.
+- **Run time:** edit the `cron` line in `.github/workflows/daily.yml`. It is in UTC, and the last number is the weekday (1 is Monday).
+- **Days covered:** `DAYS` near the top of `scripts/daily.py` (default 7).
 - **Number of stories:** `TOP_N` and `LAUNCH_N` near the top of `scripts/daily.py`.
 - **Claude model:** add a repository variable `CLAUDE_MODEL` (default `claude-sonnet-5-5`).
 - **Which stories appear:** a story is shown only if at least two Zhihu or WeChat posts are about that specific story, and the reaction is more than mentions in daily Hacker News roundups.
 
 ## If something goes wrong
 
-- **Red X in Actions:** open the run and read the "Build today's edition" step. If the script fails, it writes nothing, so yesterday's edition stays online.
+- **Red X in Actions:** open the run and read the "Build this week's edition" step. If the script fails, it writes nothing, so last week's edition stays online.
 - **"Every Telem call failed":** the Telem key is wrong or out of credits. Check https://app.telem.ai.
 - **"Missing ANTHROPIC_API_KEY" or 401 errors:** recheck the secret names in step 3. They must match exactly.
 - **Push refused (403):** Settings > Actions > General > Workflow permissions > choose "Read and write permissions".
-- **Site did not change:** in Netlify, check Deploys. Each morning's commit, "Daily edition YYYY-MM-DD", should trigger one.
+- **Site did not change:** in Netlify, check Deploys. Each Monday's commit, "Weekly edition YYYY-MM-DD", should trigger one.
 
 ## Costs
 
-Each run makes about 90 Telem searches (two Zhihu providers and one WeChat provider) and two Claude calls. See your usage at https://app.telem.ai and https://console.anthropic.com. GitHub Actions and Netlify's free plans cover the rest.
+Each run makes up to about 180 Telem searches (two Zhihu providers and one WeChat provider) and two Claude calls. See your usage at https://app.telem.ai and https://console.anthropic.com. GitHub Actions and Netlify's free plans cover the rest.
 
 ## Running it on your own computer
 

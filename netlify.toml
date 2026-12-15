@@ -1,6 +1,7 @@
 [build]
   publish = "site"
-  command = ""
+  # Link previews need a full image address. $URL is the site's own address, set by Netlify.
+  command = "sed -i \"s|content=\\\"og.png\\\"|content=\\\"$URL/og.png\\\"|g\" site/index.html"
 
 [[headers]]
   for = "/data/*"
