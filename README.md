@@ -67,7 +67,7 @@ From then on it runs by itself every Monday at 5:13 AM Pacific (6:13 AM during d
 
 ## Costs
 
-Each run makes up to about 180 Telem searches (two Zhihu providers and one WeChat provider) and two Claude calls. See your usage at https://app.telem.ai and https://console.anthropic.com. GitHub Actions and Netlify's free plans cover the rest.
+Each run makes up to about 180 Telem searches (two Zhihu providers and one WeChat provider) and a handful of Claude calls (two for the edition, plus one for every 40 posts to translate). See your usage at https://app.telem.ai and https://console.anthropic.com. GitHub Actions and Netlify's free plans cover the rest.
 
 ## Running it on your own computer
 
