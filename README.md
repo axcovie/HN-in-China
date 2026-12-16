@@ -16,6 +16,11 @@ netlify.toml               tells Netlify to serve the site folder
 
 The two files named `daily` now run weekly. They keep their names so that uploading this folder over an older copy replaces the daily job instead of adding a second one.
 
+## Two ways to update it each week
+
+- **Claude scheduled task (in use).** Every Monday a Claude cloud session follows `scripts/WEEKLY.md`, searches through the Telem connector, and pushes new files to `site/data`. It needs no API keys or GitHub secrets. Manage it at https://claude.ai/code/routines.
+- **GitHub Action (off).** `.github/workflows/daily.yml` does the same with an Anthropic API key and a Telem key. The setup below is for this option; steps 2 and 4 apply to both. Its timer is commented out so the two do not clash.
+
 ## One time setup (about 20 minutes)
 
 ### 1. Get an Anthropic API key
