@@ -1,10 +1,7 @@
 [
  {
-  "date": "2026-12-12",
-  "collected_at": "2026-12-12T04:12:43Z",
-  "headline": "China is talking about two AI stories: how cheap GPT-6.3 is, and the TRACE Act fight over open models.",
-  "mood": "Two AI stories dominate the Chinese internet today. GPT-6.3 Astra is everywhere, framed mostly around its cost advantage over Claude Fable 5.2. The TRACE Act fight is read as a US move against Chinese open models, and Anthropic takes most of the heat. Chinese tech writers watch HN closely: several WeChat accounts publish daily HN digests, so even niche stories like the jank rename get a mention.",
-  "stories": 13,
-  "telem_calls": 87
+  "date": "2026-12-15",
+  "collected_at": "2026-12-15T20:53:42Z",
+  "stories": 12
  }
 ]
