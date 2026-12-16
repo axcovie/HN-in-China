@@ -9,7 +9,7 @@ Steps:
   2. Ask Claude for Chinese search terms and story-specific matching rules.
   3. Search Zhihu and WeChat through Telem (TELEM_API_KEY).
   4. Keep only posts that are about each specific story.
-  5. Ask Claude to rate the reaction, summarize it and translate the best posts.
+  5. Ask Claude to rate the reaction, summarize it and pick the best posts, then translate every post.
   6. Write site/data/stories.json, highlights.json and brief.json.
 
 If any step fails, nothing is written, so last week's edition stays online.
@@ -135,16 +135,31 @@ Return only JSON in this shape:
    "china_says": "one short sentence: China's take",
    "tone": "2 to 5 words",
    "summary": "3 to 5 sentences on the Chinese reaction",
-   "highlights": [{{"i": post index, "en": "one or two sentence English translation or close paraphrase of the post's title and gist"}}]
+   "highlights": [{{"i": post index, "en": "faithful English translation of the post's title", "gist": "one short sentence on what the post adds beyond its title, or an empty string"}}],
+   "replies": [{{"i": post index, "zh": "a short line copied exactly from that post's title or summary", "en": "its English translation"}}]
   }}
  }}
 }}
 
 Heat is how much the Chinese internet reacts to this specific story this week: Hot = many dedicated posts and threads; Moderate = several dedicated posts; Light = a few posts; Quiet = only mentions in daily Hacker News roundups; None = nothing found.
-Give 2 to 5 highlights for Hot, Moderate and Light stories, choosing varied viewpoints including any counterpoint. Only use posts that are about this specific story.
+Give 2 to 5 highlights for Hot, Moderate and Light stories, choosing varied viewpoints including any counterpoint, with the most striking post first. Only use posts that are about this specific story.
+Replies appear in a chat window as China's answer to the story, right after "what". Give 1 to 3 per story. Pick lines where someone reacts with an opinion, joke, worry or question that makes sense as a direct answer to "what". Skip neutral headlines, announcements and lines that only repeat the news. "zh" must be one unbroken passage of at most 45 characters, copied character for character. If no line works, return an empty list. For stories about a death, return an empty list.
 Writing rules: plain English; neutral and evenhanded, describe reactions without taking sides; attribute claims to posts; never use em dashes or en dashes (use commas, colons or separate sentences); never copy more than a short phrase of any post; for sensitive news (deaths, allegations against named people or institutions) stay factual and do not name private individuals or institutions accused of misconduct.
 
 Data:
+{data}
+"""
+
+
+TRANSLATE_PROMPT = """Below are Zhihu and WeChat posts about Hacker News stories. For each post return its index and:
+- "en": a faithful English translation of the post's title
+- "gist": one short sentence on what the post adds beyond its title, based only on the text given, or an empty string
+If a title is scrambled, unreadable characters or only a web address, return "en": "" for that post.
+Use plain English, stay neutral, attribute claims to the post, and never use em dashes or en dashes.
+
+Return only JSON: {{"posts": [{{"i": 0, "en": "...", "gist": "..."}}]}}
+
+Posts:
 {data}
 """
 
@@ -200,7 +215,36 @@ def strict_filter(results, plan):
 
 
 # 6. Output --------------------------------------------------------------------------
-def build(stories, matched, digest, date, collected_at, counts):
+def squash(s):
+    return re.sub(r"\s", "", s)
+
+
+def clean_title(p):
+    t = re.sub(r"\s*-\s*知乎$", "", p["title"]).strip()
+    if not t or re.match(r"(https?://|(www|zhuanlan)\.zhihu\.com|mp\.weixin)", t):
+        t = re.split(r"(?<=[。！？!?])", p["summary"].strip())[0][:60].strip()
+    return t or ("知乎讨论" if p["platform"] == "zhihu" else "微信文章")
+
+
+def translate_rest(hls):
+    """Translate the posts the digest did not pick. A failed batch leaves those posts in Chinese only."""
+    todo = [h for h in hls if not h["translation"]]
+    for n in range(0, len(todo), 40):
+        batch = todo[n:n + 40]
+        data = [{"i": i, "title": h["zh_title"], "text": h["_summary"]} for i, h in enumerate(batch)]
+        try:
+            got = ask_claude(TRANSLATE_PROMPT.format(data=json.dumps(data, ensure_ascii=False)))
+            for x in got.get("posts", []):
+                i = x.get("i")
+                if isinstance(i, int) and 0 <= i < len(batch):
+                    batch[i]["translation"], batch[i]["gist"] = x.get("en") or "", x.get("gist") or ""
+        except Exception as e:
+            log("Translation batch skipped:", e)
+    for h in hls:
+        del h["_summary"]
+
+
+def build(stories, matched, digest, date, collected_at, counts, everything):
     launch = set(map(str, digest.get("launch_ids", [])))
     rows, hls = [], []
     for rank, s in enumerate(stories, 1):
@@ -217,18 +261,29 @@ def build(stories, matched, digest, date, collected_at, counts):
         for h in d.get("highlights", []):
             i = h.get("i")
             if isinstance(i, int) and 0 <= i < len(posts) and h.get("en"):
-                picked.append((posts[i], h["en"]))
+                picked.append((posts[i], h["en"], h.get("gist") or ""))
         if len(picked) < 2:
             continue
+        replies = []
+        for x in d.get("replies") or []:
+            i, zh, en = x.get("i"), (x.get("zh") or "").strip(), x.get("en")
+            if not (isinstance(i, int) and 0 <= i < len(posts) and zh and en):
+                continue
+            # Only keep lines that really appear in the post.
+            if squash(zh) in squash(posts[i]["title"]) or squash(zh) in squash(posts[i]["summary"]):
+                replies.append({"platform": "Zhihu" if posts[i]["platform"] == "zhihu" else "WeChat", "zh": zh, "en": en, "url": posts[i]["url"]})
         topic = d.get("topic") if d.get("topic") in TOPICS else "aiproduct"
         rows.append({"date": date, "hn_rank": rank, "id": s["id"], "section": "AI launch" if s["id"] in launch or s["kind"] == "ai_launch" else "Top story",
                      "title": s["title"], "url": s["url"], "hn_url": s["hn_url"], "points": s["points"], "comments": s["comments"],
                      "topic": topic, "what": d.get("what", ""), "china_says": d.get("china_says", ""),
                      "heat": heat, "heat_score": HEAT_SCORE[heat], "tone": d.get("tone", ""), "summary": d.get("summary", ""),
-                     "zhihu_matches": zh_n, "wechat_matches": wx_n})
-        for p, en in picked:
+                     "zhihu_matches": zh_n, "wechat_matches": wx_n, "replies": replies[:3]})
+        used = {p["url"] for p, _, _ in picked}
+        picked += [(p, "", "") for p in everything.get(s["id"], []) if p["url"] not in used]  # translated later
+        for p, en, gist in picked:
             hls.append({"date": date, "story_id": s["id"], "platform": "Zhihu" if p["platform"] == "zhihu" else "WeChat",
-                        "zh_title": p["title"], "translation": en, "url": p["url"], "author": ""})
+                        "zh_title": clean_title(p), "translation": en, "url": p["url"], "author": "", "gist": gist,
+                        "_summary": p["summary"][:220]})
     if not rows:
         raise RuntimeError("No story had enough Chinese reaction this week; keeping last week's edition.")
     brief = [{"date": date, "collected_at": collected_at, "stories": len(rows)}]
@@ -241,7 +296,7 @@ def no_dashes(obj):
     if isinstance(obj, list):
         return [no_dashes(x) for x in obj]
     if isinstance(obj, dict):
-        return {k: (v if k in ("title", "url", "hn_url", "zh_title") else no_dashes(v)) for k, v in obj.items()}
+        return {k: (v if k in ("title", "url", "hn_url", "zh_title", "zh") else no_dashes(v)) for k, v in obj.items()}
     return obj
 
 
@@ -276,6 +331,7 @@ def main():
     for s in stories:
         log(f'  {len(matched.get(s["id"], [])):3d} posts  {s["title"][:70]}')
 
+    everything = dict(matched)  # every matching post; "matched" is capped below for the digest
     counts = {sid: (sum(p["platform"] == "zhihu" for p in ps), sum(p["platform"] == "wechat" for p in ps)) for sid, ps in matched.items()}
     payload = []
     for s in stories:
@@ -291,13 +347,14 @@ def main():
                         "posts": [{"i": i, "platform": p["platform"], "title": p["title"], "summary": p["summary"][:220]} for i, p in enumerate(posts)]})
     digest = ask_claude(DIGEST_PROMPT.format(topics=TOPICS, data=json.dumps(payload, ensure_ascii=False)), max_tokens=32000)
 
-    rows, hls, brief = build(stories, matched, digest, date, collected_at, counts)
+    rows, hls, brief = build(stories, matched, digest, date, collected_at, counts, everything)
+    translate_rest(hls)
     rows, hls = no_dashes(rows), no_dashes(hls)
     DATA.mkdir(parents=True, exist_ok=True)
     for name, obj in (("stories", rows), ("highlights", hls), ("brief", brief)):
         (DATA / f"{name}.json").write_text(json.dumps(obj, ensure_ascii=False, indent=1))
     set_preview_url()
-    log(f"Wrote {len(rows)} stories and {len(hls)} translated posts for {date}")
+    log(f"Wrote {len(rows)} stories and {len(hls)} posts for {date}")
 
 
 if __name__ == "__main__":
