@@ -1,0 +1,46 @@
+name: Weekly edition
+
+on:
+  schedule:
+    # Every Monday. 13:13 UTC = 5:13 AM Pacific in winter, 6:13 AM in summer
+    - cron: "13 13 * * 1"
+  workflow_dispatch: {}   # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build this week's edition
+        env:
+          TELEM_API_KEY: ${{ secrets.TELEM_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          TZ: America/Los_Angeles
+        run: python3 scripts/daily.py
+
+      - name: Publish
+        run: |
+          git config user.name "weekly-edition-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Weekly edition $(TZ=America/Los_Angeles date +%Y-%m-%d)"
+            git push
+          fi
