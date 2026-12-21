@@ -1,1152 +1,532 @@
 [
  {
-  "date": "2026-12-15",
-  "story_id": "50837118",
-  "platform": "WeChat",
-  "zh_title": "离谱！Github 骚操作被开发者吐槽，直接登上 HN 首页：这错误太低级了吧？还是说有意为之？",
-  "translation": "Absurd! Developers roast GitHub all the way to the HN front page. Is this mistake really that basic, or was it on purpose?",
-  "url": "https://mp.weixin.qq.com/s/P7dJS2FwaKqx8uK_DMvh1A",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837118",
+  "date": "2026-12-21",
+  "story_id": "50924202",
   "platform": "Zhihu",
-  "zh_title": "怎么看待Github 费率计算存在低级错误、多年未改？",
-  "translation": "What do you make of GitHub's basic fee calculation error going unfixed for years?",
-  "url": "https://www.zhihu.com/question/2114747692979180238/answer/2114749645188604058",
+  "zh_title": "如何看待Anna's Archive（安娜的档案）可能终止运营？",
+  "translation": "How should we view the possible shutdown of Anna's Archive? (Zhihu question)",
+  "url": "https://www.zhihu.com/question/2116825025974105496/answer/2116872147444429761",
   "author": "",
-  "gist": ""
+  "gist": "Answerers describe the loss for Chinese readers who depended on its book collection."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50837118",
+  "date": "2026-12-21",
+  "story_id": "50924202",
   "platform": "Zhihu",
-  "zh_title": "如何看GitHub把1000美元开源赞助当成手续费",
-  "translation": "What do you think of GitHub treating a $1,000 open source donation as a processing fee?",
-  "url": "https://www.zhihu.com/question/2115041035982214446",
+  "zh_title": "安娜的档案宣布终止运营盗版图书馆安娜的档案(Anna's Archive)可能永久关闭。该平台运营方表示，由于…",
+  "translation": "Anna's Archive announces it will stop operating: the pirate library may close permanently",
+  "url": "https://www.zhihu.com/pin/2116968785647252688",
   "author": "",
-  "gist": ""
+  "gist": "Relays the operators' statement that suspected enforcement left them without servers and most donations."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50837118",
+  "date": "2026-12-21",
+  "story_id": "50924202",
   "platform": "Zhihu",
-  "zh_title": "如何看GitHub把1000美元开源赞助当成手续费，只向开发者支付60美元",
-  "translation": "What do you think of GitHub treating a $1,000 donation as the fee and paying the developer only $60?",
-  "url": "https://www.zhihu.com/question/2115041035982214446/answer/2115065470386693464",
+  "zh_title": "Anna's Archive 下线后：BT 种子抢救与离线检索工具指南",
+  "translation": "After Anna's Archive goes down: a guide to rescuing torrents and offline search tools",
+  "url": "https://zhuanlan.zhihu.com/p/2118040377286472245",
   "author": "",
-  "gist": "Retells the OpenFreeMap author's account: the donation and the fee were swapped, which cost the project money for two years."
+  "gist": "Shifts to how users can preserve and search the material that remains."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50837118",
+  "date": "2026-12-21",
+  "story_id": "50924202",
   "platform": "Zhihu",
-  "zh_title": "如何看GitHub把1000美元开源赞助当成手续费，只向开发者支付60美元",
-  "translation": "What do you think of GitHub treating a $1,000 donation as the fee and paying the developer only $60?",
-  "url": "https://www.zhihu.com/question/2115041035982214446/answer/2115043490790897199",
+  "zh_title": "如何看待Anna's Archive（安娜的档案）可能终止运营？",
+  "translation": "How should we view the possible shutdown of Anna's Archive?",
+  "url": "https://www.zhihu.com/question/2116825025974105496",
   "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
+  "gist": "Relays the operators' statement that servers were locked in a suspected enforcement action."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
-  "platform": "WeChat",
-  "zh_title": "DeepSeek首次明牌！新一代模型昇腾与英伟达联合训练",
-  "translation": "DeepSeek shows its cards for the first time: the new model was trained on Huawei Ascend and Nvidia chips together.",
-  "url": "https://mp.weixin.qq.com/s/4-gdgGeL7t09TmTeQTJ8FQ",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50924202",
   "platform": "Zhihu",
-  "zh_title": "如何评价Deepseek V4.1-Flash-1214？",
-  "translation": "What do you make of DeepSeek V4.1-Flash-1214?",
-  "url": "https://www.zhihu.com/question/2115879674416981763/answer/2115908564069905557",
+  "zh_title": "每日佳软推荐2026-12-20",
+  "translation": "Daily good software picks 2026-12-20",
+  "url": "https://zhuanlan.zhihu.com/p/2118040363290187317",
   "author": "",
-  "gist": "The improvement looks big on paper, but in my own tests it is just average."
+  "gist": "A roundup that lists a torrent health dashboard and an offline search tool for the archive."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50966598",
   "platform": "Zhihu",
-  "zh_title": "DeepSeek V4.1 Flash 1214 评测",
-  "translation": "A review of DeepSeek V4.1 Flash 1214",
-  "url": "https://zhuanlan.zhihu.com/p/2116109385877435033",
+  "zh_title": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+  "translation": "Open source community strikes back at Anthropic! The \"MIT+No Claude\" license goes viral, 800+ repositories adopt it",
+  "url": "https://zhuanlan.zhihu.com/p/2118059708561084953",
   "author": "",
-  "gist": "Nine tasks: clearly stronger than the October version, but it now thinks much longer, so the total cost more than doubled."
+  "gist": "Explains the terms and notes individual developers can still pick their own tools."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50966598",
   "platform": "Zhihu",
-  "zh_title": "DeepSeek 1214：一次会话 4 美分，只排第 11",
-  "translation": "DeepSeek 1214: four cents a session, but only 11th on the leaderboard.",
-  "url": "https://zhuanlan.zhihu.com/p/2115928906834376119",
+  "zh_title": "如何评价社区在MIT协议基础上去除对Anthropic授权，制定MITNC协议？",
+  "translation": "What to make of the community dropping Anthropic's permission from the MIT license to create MITNC?",
+  "url": "https://www.zhihu.com/question/2117972305649349569",
   "author": "",
-  "gist": ""
+  "gist": "Links the license to Anthropic's December 18 announcement on pretraining research."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50966598",
   "platform": "Zhihu",
-  "zh_title": "DeepSeek 模型上新，能力加强还要用国产卡做RSI",
-  "translation": "DeepSeek's new model is stronger, and the company wants to use Chinese chips for AI that improves itself.",
-  "url": "https://zhuanlan.zhihu.com/p/2116138721733104093",
+  "zh_title": "Anthropic遭连夜拉黑！英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
+  "translation": "Anthropic blacklisted overnight! Nvidia and Musk lead the boycott as MIT No Claude tops GitHub",
+  "url": "https://zhuanlan.zhihu.com/p/2118240166158537393",
   "author": "",
-  "gist": ""
+  "gist": "Frames the license as part of a wider backlash."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "如何评价 Deepseek V4.1-Flash-1214？",
-  "translation": "What do you make of DeepSeek V4.1-Flash-1214?",
-  "url": "https://www.zhihu.com/question/2115879674416981763",
+  "zh_title": "AI早报12.20｜Claude研究限制与代码图工具",
+  "translation": "AI Morning Brief 12.20: Claude research limits and a code graph tool",
+  "url": "https://zhuanlan.zhihu.com/p/2117863886456210005",
   "author": "",
-  "gist": "The main Zhihu thread on the release, with more than 200 answers."
+  "gist": "Relays the postdoc's report of the bio safety flag blocking cell analysis code."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "如何评价 Deepseek V4.1-Flash-1214？",
-  "translation": "What do you make of DeepSeek V4.1-Flash-1214?",
-  "url": "https://www.zhihu.com/question/2115879674416981763/answer/2115901763597489576",
+  "zh_title": "Claude 成功为活鼠进行脑部手术但旗舰模型拒执行，这对具身智能发展有何启示？ - 安柒lihua 的回答",
+  "translation": "Claude successfully performed brain surgery on a live mouse but the flagship model refused: what does it mean for embodied AI?",
+  "url": "https://www.zhihu.com/question/2099832340654601372/answer/2100885482141914756",
   "author": "",
-  "gist": "Notes that people spotted the change around 5 o'clock, when the model's fingerprint changed."
+  "gist": "Describes a workaround that used another agent without telling it the task involved a live animal."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "深夜突袭！DeepSeek-V4.1-Flash-1214深度评测：昇腾950DT混训，代码反超旗舰，价格仅1/33",
-  "translation": "Late night surprise! An in-depth review of DeepSeek-V4.1-Flash-1214: trained partly on Ascend 950DT, beats flagships at code, at 1/33 of the price",
-  "url": "https://zhuanlan.zhihu.com/p/2115943753043161827",
+  "zh_title": "Anthropic发布新版模型：Claude Opus 5.5性能如何？",
+  "translation": "Anthropic releases a new model: how does Claude Opus 5.5 perform?",
+  "url": "https://zhuanlan.zhihu.com/p/2086796855753688428",
   "author": "",
-  "gist": "Ranks it first of six models at repairing code, but well behind the best closed models on research level math."
+  "gist": "A benchmark comparison of Opus 5.5 against other recent models."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "如何评价 Deepseek V4.1-Flash-1214？",
-  "translation": "What do you make of DeepSeek V4.1-Flash-1214?",
-  "url": "https://www.zhihu.com/question/2115879674416981763/answer/2115944159869669385",
+  "zh_title": "要不要把 Claude Code 日常模型换成 Opus 5.5？先看清官方对照和独立评测再接入",
+  "translation": "Should you switch Claude Code's daily model to Opus 5.5? Check the official comparison and independent tests first",
+  "url": "https://zhuanlan.zhihu.com/p/2110451582479487377",
   "author": "",
-  "gist": "The new version matches the old one at 40% effort, so it will feel better to use, but you have to push it harder to get its best work."
+  "gist": "Says the official release notes put its cost about 40 percent below Opus 5."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "如何评价2026年12月14日发布的deepseek-v4.1flash-1214？",
-  "translation": "What do you make of deepseek-v4.1flash-1214, released on December 14, 2026?",
-  "url": "https://www.zhihu.com/question/2115896754327625955",
+  "zh_title": "如何看待Claude Opus 5.5？ - 指给我敌人在哪里 的回答",
+  "translation": "What do you think of Claude Opus 5.5? An answer by a Zhihu user",
+  "url": "https://www.zhihu.com/question/2085915813794658081/answer/2085930559038146029",
   "author": "",
-  "gist": "Quotes the announcement that it was trained on both Nvidia and Ascend 950DT chips."
+  "gist": "A skeptical answer saying current AI still falls short on biology and on hard programming tests."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
+  "date": "2026-12-21",
+  "story_id": "50968353",
   "platform": "Zhihu",
-  "zh_title": "DeepSeek 发布V4.1-Flash-1214、OpenAI 推出Mac 版 Skydive",
-  "translation": "DeepSeek releases V4.1-Flash-1214, and OpenAI launches Skydive for Mac",
-  "url": "https://zhuanlan.zhihu.com/p/2116121429758550421",
+  "zh_title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
+  "translation": "Just now, Claude Fable 5.2 tops the world rankings and beats Opus 5.5 overnight",
+  "url": "https://zhuanlan.zhihu.com/p/2103458188578365924",
   "author": "",
-  "gist": "A news roundup. It notes that the model weights are out under the MIT license."
+  "gist": "Describes the company's own release examples, with the numbers attributed to its materials."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50889013",
-  "platform": "Zhihu",
-  "zh_title": "如何评价DeepSeek v4.1 Flash 1214？",
-  "translation": "What do you make of DeepSeek v4.1 Flash 1214?",
-  "url": "https://www.zhihu.com/question/2115889046778135032",
-  "author": "",
-  "gist": "A second, smaller Zhihu thread that links to the official change log."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889013",
-  "platform": "WeChat",
-  "zh_title": "刚刚，DeepSeek更新V4.1-Flash-1214",
-  "translation": "Just now: DeepSeek updates V4.1-Flash-1214",
-  "url": "https://mp.weixin.qq.com/s/PQnyTOpbGO8LTfghGZjCzQ",
-  "author": "",
-  "gist": "Focuses on running several tools at once, stronger computer use, and Nvidia and Huawei chips appearing side by side."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889013",
-  "platform": "Zhihu",
-  "zh_title": "如何评价 Deepseek V4.1-Flash-1214？",
-  "translation": "What do you make of DeepSeek V4.1-Flash-1214?",
-  "url": "https://www.zhihu.com/question/2115879674416981763/answer/2115886797137916467",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "下载开源模型要实名制？开发者炸开锅了！网友：快去囤硬盘",
-  "translation": "Real names required to download open models? Developers erupt. Netizens: go hoard hard drives.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652816403&idx=1&sn=380424fd1382289345453d679a0f7e6b&chksm=85f83ce1f2ee2f73951c8fca49467c89e6ac8685649cd3af2a7e6bbd709743584e40fe41bca2#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "Zhihu",
-  "zh_title": "怎么看美国两党提出TRACE Act，要求GitHub和 HF 对开源 AI 模型上传下载实施实名制？",
-  "translation": "What do you make of the bipartisan TRACE Act, which would make GitHub and HF check real names for uploads and downloads of open AI models?",
-  "url": "https://www.zhihu.com/question/2114468039471253303/answer/2114954354197381302",
-  "author": "",
-  "gist": "A top answer argues hackers will not care about ID checks; the real targets are ordinary users running cheap open models."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "美国拟要求下载中国AI工具的人员进行登记，外交部回应：不应泛化国家安全概念，任意打压其他国家",
-  "translation": "US plans to register people who download Chinese AI tools. China's Foreign Ministry says national security should not be stretched to hold back other countries.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTkwMzc4Mg==&mid=2652564440&idx=1&sn=c6b9fead4c7b3b845fd09fa2ed3fb138&chksm=bd9dbb50c815aa0e831645a1f0c75877c34ad9afb97f41125ea8252e2b198d0dd933acce9a2f&scene=27",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "Zhihu",
-  "zh_title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
-  "translation": "Hugging Face may have to check IDs for downloads. Who is this US move really aimed at?",
-  "url": "https://zhuanlan.zhihu.com/p/2114792695906430991",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "Zhihu",
-  "zh_title": "如何评价 Anthropic CEO发布的文章《我们对于开放权重模型的立场》？",
-  "translation": "What do you make of the Anthropic CEO's article, Our Position on Open Weight Models?",
-  "url": "https://www.zhihu.com/question/2065381249368299375/answer/2065478503689195675",
-  "author": "",
-  "gist": "A counterpoint: Anthropic says it does not advocate a blanket ban on open weight models, nor a ban on US companies using Chinese open models."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "OpenAI 宣称攻克「加强版」黎曼猜想，海外下载国产开源模型要实名了？｜AI Weekly 12.7-12.13",
-  "translation": "OpenAI claims a stronger version of the Riemann hypothesis; will downloading Chinese open models overseas need real names?",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzkwMzYzMTc5NA==&mid=2247526062&idx=1&sn=98c107308c05bdde4daf3e23ca759f1e&chksm=c1efab4cc86c84c7ab1386f8b531f936f6fb552efc3bdddab1410804a57c0ef2ea4e0f7b1a71",
-  "author": "",
-  "gist": "A weekly roundup. It explains that the TRACE Act draft would have sites record a downloader's name, country, email and phone number, and that it is still only a proposal."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "美国国会提出法案，拟要求美国网络平台对下载中国AI工具的人员进行登记，外交部：不应泛化国家安全概念，任意出台各种措施打压其他国家",
-  "translation": "A bill in the US Congress would register people who download Chinese AI tools. Foreign Ministry: do not stretch national security to hold back other countries",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzA5NTY5MzUxMQ==&mid=2651289096&idx=1&sn=3b6475d1569066fb3d47408d76b4837d&chksm=8ab40ee8847afed8fa90bfc10a58120e82d016f12a0a34ec9e0cd4263a341d4dde94f1a2ac8e&scene=27",
-  "author": "",
-  "gist": "Carries the question from an AFP reporter and the ministry's reply."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "网络炸锅！Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”",
-  "translation": "Internet explodes: Anthropic's CEO admits to pushing AI bills behind the scenes, and netizens say he smears Nvidia and Jensen Huang because he fears open models.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247650677&idx=1&sn=3cf693b7bc3cffe368b433f9d9e2dc92&chksm=a796fc9ed8af241ba84c8fa5fd66a88d9e0cfd343f62a8f1248fbb3961848bbce50b6cc598bf#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50852005",
-  "platform": "WeChat",
-  "zh_title": "图灵奖得主杨立昆锐评Anthropic掌门人：中世纪邪教！",
-  "translation": "Turing Award winner Yann LeCun on Anthropic's boss: a medieval cult!",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA==&mid=2655402858&idx=2&sn=d170327d0b01633b491891b8ab3a9491&chksm=bc01d9adfedb9735d20374d3b67a4667daa87ec768d74bc51f99f1cdf6b784b3f54160973357#rd",
-  "author": "",
-  "gist": "He accuses Amodei of exaggerating AI danger to outlaw open models."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-  "translation": "GPT-6.3 Astra flips the table overnight: good taste, bigger quotas. Netizens: it should be called GPT-7.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651121212&idx=1&sn=649269f6d2a7cff3b0ad6b91698fa3a2&chksm=bcca538b8f73bb063383628672e64801edf8abeaab454022bf060eeda80c43556a02807747a6#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "GPT-6.3 Astra 持续模式任务成本增至 3 倍，综合评分却降了",
-  "translation": "GPT-6.3 Astra's persistent mode triples the cost per task, yet the overall score went down.",
-  "url": "https://zhuanlan.zhihu.com/p/2115002070285797066",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "史上最强GPT-6.3 Astra实测：麻了，设计师、电影行业被暴击！",
-  "translation": "Hands-on with the strongest GPT yet: designers and the film industry take a direct hit.",
-  "url": "https://zhuanlan.zhihu.com/p/2115062512450278163",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "GPT-6.3 Astra 离榜首只差 1 分：比分数更值得看的，是 token、成本和幻觉",
-  "translation": "One point from the top: tokens, cost and hallucinations matter more than the score.",
-  "url": "https://zhuanlan.zhihu.com/p/2115058664465815121",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra?",
-  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2115019657547624981",
-  "author": "",
-  "gist": "Don't expect a qualitative leap from 6.3. It is certainly stronger, but it is not a step change."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "GPT-6.3 Astra 发布！重回巅峰，3 倍使用额度",
-  "translation": "GPT-6.3 Astra is out! Back on top, with three times the usage",
-  "url": "https://zhuanlan.zhihu.com/p/2115078984044172151",
-  "author": "",
-  "gist": "A long time paying Codex user says OpenAI has really pulled it off this time, after a weak 6.2."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "OpenAI于2026年12月11日发布旗舰模型GPT-6.3 Astra",
-  "translation": "OpenAI released its flagship model GPT-6.3 Astra on December 11, 2026",
-  "url": "https://zhuanlan.zhihu.com/p/2115049090979516876",
-  "author": "",
-  "gist": "From an AI news roundup."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI 正式推出全新旗舰模型 GPT-6.3 Astra！",
-  "translation": "Just now: OpenAI officially launches its new flagship, GPT-6.3 Astra!",
-  "url": "https://mp.weixin.qq.com/s/RnzYhSkJKDwLK-5XF_H0zg",
-  "author": "",
-  "gist": "Says one task costs $4.40, less than a tenth of Claude Fable 5.2, and that the model can now understand sound and video directly."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI 正式推出全新旗舰模型 GPT-6.3 Astra！",
-  "translation": "Just now: OpenAI officially launches its new flagship, GPT-6.3 Astra!",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080125&idx=1&sn=e71af27ae0e6bbb9f312b62b9b2657e7&chksm=855050d964136412069d2a98d0afbf4f56453ff55576e0f1e3759d6dc404c3ec0ce7a177f208",
-  "author": "",
-  "gist": "The same article, posted by another WeChat account link."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "北京时间周六凌晨，OpenAI正式发布GPT-6.3 Astra",
-  "translation": "Early Saturday Beijing time, OpenAI officially released GPT-6.3 Astra",
-  "url": "https://mp.weixin.qq.com/s/taBxlolEeeU1JEmgCauqcQ",
-  "author": "",
-  "gist": "Highlights direct video and audio understanding, and a mode that can work on its own for up to 24 hours."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "全面评测GPT-6.3 Astra：和AGI的第一次亲密接触",
-  "translation": "A full review of GPT-6.3 Astra: a first close encounter with AGI",
-  "url": "https://mp.weixin.qq.com/s/ftt1qUvBE44zEH4q69u9zQ",
-  "author": "",
-  "gist": "The reviewers say it may be the first model to give them the feeling of AGI."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "WeChat",
-  "zh_title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
-  "translation": "OpenAI's new king GPT-6.3 Astra arrives, far ahead of Fable 5.2 at one tenth the cost",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748459&idx=1&sn=a96dbae5971be4fd0c74fc759aef4d06&chksm=f05e636102dc66554a01ca05cd934ccc575492eca5ea027ee687806b44c531ae304dfdd005ca&scene=0",
-  "author": "",
-  "gist": "Adds that some think OpenAI's biggest mistake was not calling it GPT-7."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "说下 GPT-6.3-Astra 到底怎么样？",
-  "translation": "So how good is GPT-6.3-Astra, really?",
-  "url": "https://zhuanlan.zhihu.com/p/2115144552092913782",
-  "author": "",
-  "gist": "A strong model that fixes many weak spots, the writer says, but Google's Neon still writes with more warmth and understands requests better."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价OpenAI 发布的GPT-6.3 Astra？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra?",
-  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2114982682685879497",
-  "author": "",
-  "gist": "Points to the Vals AI index, where it scored 71.74% and took first place. The previous version was eighth."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价刚发布的 GPT-6.3 Astra（API 定价 $8/$40）？附 2026 年 12 月主流大模型 API 成本横评",
-  "translation": "What do you make of the new GPT-6.3 Astra (API price $8/$40)? With a cost comparison of major models for December 2026",
-  "url": "https://zhuanlan.zhihu.com/p/2115069403398259479",
-  "author": "",
-  "gist": "Argues that the bill depends less on the list price than on the surcharge for long inputs and how often the cache is used."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价 GPT-6.3 Astra？拆解基准账单、持续模式与安全边界",
-  "translation": "What do you make of GPT-6.3 Astra? A breakdown of the benchmark costs, persistent mode and safety limits",
-  "url": "https://zhuanlan.zhihu.com/p/2115593304637190874",
-  "author": "",
-  "gist": "For ordinary users: you can upload video or audio, and you get three times the usage."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价 OpenAI 发布的 GPT-6.3 Astra？有哪些值得关注的技术变化？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra? Which technical changes matter?",
-  "url": "https://zhuanlan.zhihu.com/p/2115865975564277685",
-  "author": "",
-  "gist": "Says the point is not the test scores, but that the model is now allowed to take its time."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "看懂视频、听懂声音、连干 24 小时：GPT-6.3 强在哪，又有哪些水分",
-  "translation": "It watches video, hears sound and works 24 hours straight: where GPT-6.3 is strong, and where it is padded",
-  "url": "https://zhuanlan.zhihu.com/p/2115228663188811933",
-  "author": "",
-  "gist": "Notes that an independent index still puts it one point behind a rival."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "GPT-6.3 Astra 登顶 Vals 工作任务榜，这一代强在哪？",
-  "translation": "GPT-6.3 Astra tops the Vals work ranking: what is this generation good at?",
-  "url": "https://zhuanlan.zhihu.com/p/2115014153094033447",
-  "author": "",
-  "gist": "Puts it 1.39 points ahead of Claude Fable 5.2 on coding, finance, law and tax tasks."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "GPT-6.3 Astra 编程重构、跨语言迁移与 105 万长上下文文档工程实测：基于 18 组一线仓库案例与多模型分工架构",
-  "translation": "GPT-6.3 Astra tested on code refactoring, language migration and very long documents: 18 real cases and a plan for splitting work between models",
-  "url": "https://zhuanlan.zhihu.com/p/2115061887217951609",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价OpenAI 发布的GPT-6.3 Astra？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra?",
-  "url": "https://www.zhihu.com/question/2114922307508494984",
-  "author": "",
-  "gist": "The main Zhihu thread on the launch."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价OpenAI 发布的GPT-6.3 Astra？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra?",
-  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2115051491429969987",
-  "author": "",
-  "gist": "Some scores went up and some went down, and the gains are not that large."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "如何评价OpenAI 发布的GPT-6.3 Astra？",
-  "translation": "What do you make of OpenAI's GPT-6.3 Astra?",
-  "url": "https://www.zhihu.com/question/2114922307508494984/answer/2114999076492268150",
-  "author": "",
-  "gist": "The published results look very strong, and handling sound and video frames directly is a clear improvement."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
-  "translation": "OpenAI's new king GPT-6.3 Astra arrives, far ahead of Fable 5.2 at one tenth the cost.",
-  "url": "https://zhuanlan.zhihu.com/p/2114998191489929718",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？",
-  "translation": "What do you make of GPT 6.3 Astra finally dropping its stock phrases, with OpenAI even accepting lower scores on some measures to fix it?",
-  "url": "https://www.zhihu.com/question/2114996282133582403/answer/2115001007453255265",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50857431",
-  "platform": "Zhihu",
-  "zh_title": "OpenAI 发新旗舰 GPT-6.3，HN 评论区却把赞都投给了谷歌",
-  "translation": "OpenAI ships its new flagship GPT-6.3, but HN commenters give their upvotes to Google",
-  "url": "https://zhuanlan.zhihu.com/p/2114964610981814879",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
-  "zh_title": "OpenAI发布“嘴控”功能Skydive，动嘴就能让AI操控电脑，干活速度比人快近50倍",
-  "translation": "OpenAI releases Skydive, a mouth control feature: just talk and AI runs your computer, nearly 50 times faster than a person",
-  "url": "https://zhuanlan.zhihu.com/p/2116148841800020230",
+  "zh_title": "OpenAI 的 Skydive：快 26 倍，只够用 2.7 小时",
+  "translation": "OpenAI's Skydive: 26 times faster, but only enough for 2.7 hours",
+  "url": "https://zhuanlan.zhihu.com/p/2116660983116649872",
   "author": "",
-  "gist": "The catch is that it is pricey and the quota runs out fast."
+  "gist": "Argues the usage quota is the catch and notes users in the EU, UK and Switzerland lack access."
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "实测 Skydive：操控电脑快到离谱，终于能扔掉键盘鼠标了，这是一次颠覆性的交互革命！",
+  "translation": "Hands-on with Skydive: computer control is absurdly fast, you can finally throw away the keyboard and mouse",
+  "url": "https://zhuanlan.zhihu.com/p/2116163624980975716",
+  "author": "",
+  "gist": "A reviewer who doubted earlier computer-use demos says this one held up."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI 发布 Skydive，采了三年真机数据，不如更新一版模型来得快？",
+  "translation": "OpenAI releases Skydive: three years of real machine data, quicker to just update the model?",
+  "url": "https://zhuanlan.zhihu.com/p/2117386564087108796",
+  "author": "",
+  "gist": "Questions whether collecting data was worth it compared with updating the model."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+  "translation": "Skydive reverse engineered right after launch, 6.3k GitHub stars",
+  "url": "https://zhuanlan.zhihu.com/p/2116464205968700979",
+  "author": "",
+  "gist": "Highlights the streaming approach at about 30 frames per second."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI 的 Skydive：当速度跨越临界点，交互逻辑就变了",
+  "translation": "OpenAI's Skydive: when speed crosses a threshold, the logic of interaction changes",
+  "url": "https://zhuanlan.zhihu.com/p/2116236240957730893",
+  "author": "",
+  "gist": "Compares click speeds of the old computer use feature with Skydive."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "OpenAI推出Skydive：说话就能操作电脑",
+  "translation": "OpenAI launches Skydive: operate your computer by speaking",
+  "url": "https://zhuanlan.zhihu.com/p/2116071489694852072",
+  "author": "",
+  "gist": "Explains where it is available first and how to find it in the app."
+ },
+ {
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
   "zh_title": "要干掉鼠标、键盘！OpenAI 发布 Skydive",
-  "translation": "Out to kill the mouse and keyboard: OpenAI releases Skydive.",
+  "translation": "Aiming to replace the mouse and keyboard! OpenAI releases Skydive",
   "url": "https://zhuanlan.zhihu.com/p/2116028557373850818",
   "author": "",
-  "gist": ""
+  "gist": "Quotes an OpenAI manager calling it a replacement for the mouse and keyboard."
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
-  "zh_title": "DeepSeek-V4.1-Flash 缓存2 分钱跑电脑操作：实操配置与4 ...",
-  "translation": "DeepSeek-V4.1-Flash runs your computer for two cents with caching: hands-on setup and 4 ...",
-  "url": "https://zhuanlan.zhihu.com/p/2116119685624353728",
+  "zh_title": "OpenAI发布“嘴控”功能Skydive，动嘴就能让AI操控电脑，干活速度比人快近50倍",
+  "translation": "OpenAI releases the voice controlled Skydive: just speak and AI operates your computer, nearly 50 times faster than a person",
+  "url": "https://zhuanlan.zhihu.com/p/2116148841800020230",
   "author": "",
-  "gist": "DeepSeek and OpenAI collided on AI computer control on the same day. This is how to set up the cheap version."
+  "gist": "Cites a benchmark where a task takes about 2 minutes."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50895017",
-  "platform": "Zhihu",
-  "zh_title": "DeepSeek 发布V4.1-Flash-1214、OpenAI 推出Mac 版 Skydive",
-  "translation": "DeepSeek releases V4.1-Flash-1214, and OpenAI launches Skydive for Mac",
-  "url": "https://zhuanlan.zhihu.com/p/2116121429758550421",
-  "author": "",
-  "gist": "A news roundup. Describe a goal by voice or text, and the model watches the screen, clicks and types."
- },
- {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
   "zh_title": "刚刚，OpenAI Skydive颠覆AI操控电脑！随时叫停，速度狂飙26倍",
-  "translation": "Just now: OpenAI's Skydive upends how AI controls computers! Stop it at any time, and it runs 26 times faster",
+  "translation": "Just now, OpenAI's Skydive upends AI computer control! Stop it any time, speed up 26 times",
   "url": "https://zhuanlan.zhihu.com/p/2116116294089052569",
   "author": "",
-  "gist": "Quotes Sam Altman saying it can make you feel like a superhero."
+  "gist": ""
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
-  "zh_title": "如何看待OpenAI 发布Skydive，AI 操作电脑速度提升26 倍",
-  "translation": "What do you make of OpenAI's Skydive, which makes AI 26 times faster at using a computer?",
-  "url": "https://www.zhihu.com/question/2116092199033164333",
+  "zh_title": "Skydive 深度解读｜从截图到实时视频，AI 操作电脑的时间花在了哪里？",
+  "translation": "In depth on Skydive: from screenshots to live video, where does the time go when AI operates a computer?",
+  "url": "https://zhuanlan.zhihu.com/p/2117011073278665662",
   "author": "",
-  "gist": "The main Zhihu thread on the launch."
+  "gist": "Explains why live feedback matters for actions like dragging."
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "story_id": "50895017",
   "platform": "Zhihu",
-  "zh_title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代 ...",
-  "translation": "OpenAI drops Skydive overnight: AI takes over your computer at 26 times human speed! The keyboard and mouse era ...",
-  "url": "https://zhuanlan.zhihu.com/p/2116180933053358691",
+  "zh_title": "从 RPA 到 Skydive：AI 如何学会操作电脑",
+  "translation": "From RPA to Skydive: how AI learned to operate computers",
+  "url": "https://zhuanlan.zhihu.com/p/2116881591494616508",
+  "author": "",
+  "gist": "Compares rule based automation with model driven computer use."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50895017",
+  "platform": "Zhihu",
+  "zh_title": "实测Skydive之后，我宣布GPT永远是我哥们",
+  "translation": "After testing Skydive, I declare GPT my buddy forever",
+  "url": "https://zhuanlan.zhihu.com/p/2116495671847023577",
+  "author": "",
+  "gist": "A humorous hands-on review from a tech media account."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50983207",
+  "platform": "Zhihu",
+  "zh_title": "奥特曼亲封GPT-5.5「自闭天才」！16人团队连夜退订Claude",
+  "translation": "Altman calls GPT-5.5 an \"autistic genius\"! A 16 person team cancels Claude overnight",
+  "url": "https://zhuanlan.zhihu.com/p/2037097144662880594",
+  "author": "",
+  "gist": "Reports a startup replacing Claude Code with Codex and Cursor to cut costs."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50983207",
+  "platform": "Zhihu",
+  "zh_title": "zhihu.com/question/2074071189530440759",
+  "translation": "Claude Code's growth myth has burst! (Zhihu question)",
+  "url": "https://zhihu.com/question/2074071189530440759",
+  "author": "",
+  "gist": "Quotes a developer's post claiming large numbers of users are cancelling."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50983207",
+  "platform": "Zhihu",
+  "zh_title": "另一位Yao Shunyu也跳槽了：与Anthropic价值观有根本分歧",
+  "translation": "Another Yao Shunyu has also moved on: a fundamental difference in values with Anthropic",
+  "url": "https://zhuanlan.zhihu.com/p/1959232469317428746",
+  "author": "",
+  "gist": "A post about a researcher's departure and farewell note."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50955002",
+  "platform": "Zhihu",
+  "zh_title": "Anna's Archive 下线后：BT 种子抢救与离线检索工具指南",
+  "translation": "After Anna's Archive goes down: a guide to rescuing torrents and offline search tools",
+  "url": "https://zhuanlan.zhihu.com/p/2118040377286472245",
+  "author": "",
+  "gist": "Explains the dead, critical, endangered and healthy categories used by the dashboard."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50955002",
+  "platform": "Zhihu",
+  "zh_title": "每日佳软推荐2026-12-20",
+  "translation": "Daily good software picks 2026-12-20",
+  "url": "https://zhuanlan.zhihu.com/p/2118040363290187317",
+  "author": "",
+  "gist": "Lists the dashboard among several tools in a daily roundup."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50936753",
+  "platform": "Zhihu",
+  "zh_title": "告别吃内存的 Electron！OpenCode v2.6.0 用 Rust + Rune 原生重构：内存低至 40MB，还能零构建写桌面插件",
+  "translation": "Goodbye memory hungry Electron! OpenCode v2.6.0 goes native with Rust + Rune: memory as low as 40MB",
+  "url": "https://zhuanlan.zhihu.com/p/2117149574611593153",
+  "author": "",
+  "gist": "Opens with the familiar complaint that Electron apps eat memory."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50936753",
+  "platform": "Zhihu",
+  "zh_title": "Rust重写OpenCode Rune：性能提升最高100倍",
+  "translation": "Rust rewrite of OpenCode Rune: performance up to 100 times better",
+  "url": "https://zhuanlan.zhihu.com/p/2110378251709372346",
+  "author": "",
+  "gist": "Discusses how the design splits work between the Rust core, plugins and GPU drawing."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50971112",
+  "platform": "Zhihu",
+  "zh_title": "Claude API成本优化：用好缓存机制，省下五六成费用",
+  "translation": "Optimizing Claude API costs: use caching to save half or more",
+  "url": "https://zhuanlan.zhihu.com/p/2002459334932725883",
+  "author": "",
+  "gist": "Says domestic models still lag on complex tasks, so cost cutting is needed."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50971112",
+  "platform": "Zhihu",
+  "zh_title": "Opus 4.7 时代的 Claude Code 省钱实战指南",
+  "translation": "A Claude Code money saving guide for the Opus 4.7 era",
+  "url": "https://zhuanlan.zhihu.com/p/2031558966862422416",
+  "author": "",
+  "gist": "Compares API pricing with Max subscription tiers using usage figures."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50971112",
+  "platform": "Zhihu",
+  "zh_title": "Claude API 价格 2026 最新价目表：Sonnet / Opus 每百万 token 到底多少钱？",
+  "translation": "Claude API prices 2026, latest price list: how much per million tokens for Sonnet and Opus?",
+  "url": "https://zhuanlan.zhihu.com/p/2075139313592026196",
+  "author": "",
+  "gist": "Separates subscription prices from API prices, a common source of confusion."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50971112",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3 Astra 正式发布，额度翻 3 倍！这次彻底封神了吗？",
+  "translation": "GPT-6.3 Astra officially released, quota tripled! Is it truly godlike this time?",
+  "url": "https://zhuanlan.zhihu.com/p/2115188800087499235",
+  "author": "",
+  "gist": "Says it beat two rival models on a coding benchmark at much lower cost per task."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "全网都在「眩晕瘫坐」，我翻了十几篇 GPT-6.3 Astra 实测，发现三个没人提的问题",
+  "translation": "Everyone is \"stunned and slumped\"; after reading a dozen hands-on reports I found three problems nobody mentions",
+  "url": "https://zhuanlan.zhihu.com/p/2115938723468687121",
+  "author": "",
+  "gist": "Cites a higher rate of continuing without asking when it should stop."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3 Astra 离榜首只差 1 分：比分数更值得看的，是 token、成本和幻觉",
+  "translation": "GPT-6.3 Astra is one point from the top: tokens, cost and hallucination matter more than the score",
+  "url": "https://zhuanlan.zhihu.com/p/2115058664465815121",
+  "author": "",
+  "gist": "Uses a third party index where it ranks second."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "如何评价 OpenAI 发布的 GPT-6.3 Astra？",
+  "translation": "How to evaluate OpenAI's GPT-6.3 Astra?",
+  "url": "https://zhuanlan.zhihu.com/p/2115018200110863720",
+  "author": "",
+  "gist": "Urges separating official claims from what others say."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "说下 GPT-6.3-Astra 到底怎么样？",
+  "translation": "What is GPT-6.3-Astra really like?",
+  "url": "https://zhuanlan.zhihu.com/p/2115144552092913782",
+  "author": "",
+  "gist": "Gives a positive overall review."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "Anthropic发布新版模型：Claude Opus 5.5性能如何？",
+  "translation": "Anthropic releases a new model: how does Claude Opus 5.5 perform?",
+  "url": "https://zhuanlan.zhihu.com/p/2086796855753688428",
+  "author": "",
+  "gist": "A benchmark comparison of Opus 5.5 against other recent models."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3-Astra是什么_全面解析与上手指南",
+  "translation": "What is GPT-6.3-Astra: a full explanation and getting started guide",
+  "url": "https://zhuanlan.zhihu.com/p/2115865388282126764",
+  "author": "",
+  "gist": "Says the main additions are native audio and video understanding and triple quota."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3 Astra 深度研究：24小时持久模式、原生音视频理解，全项基准拆解真实能力与成本边界",
+  "translation": "GPT-6.3 Astra deep research: 24 hour persistent mode, native audio and video understanding, benchmarks broken down against real capability and cost limits",
+  "url": "https://zhuanlan.zhihu.com/p/2117697992585130191",
+  "author": "",
+  "gist": "Contrasts official benchmark claims with third party scores and hallucination reports."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3 Astra 正式发布，额度翻 3 倍！这次彻底封神了吗？",
+  "translation": "GPT-6.3 Astra officially released, quota tripled! Is it truly godlike this time?",
+  "url": "https://zhuanlan.zhihu.com/p/2115188800087499235",
+  "author": "",
+  "gist": "Says it beat two rival models on a coding benchmark at much lower cost per task."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "GPT-6.3 Astra 发布：旗舰模型开始比单任务成本了 | 今日羊报AI",
+  "translation": "GPT-6.3 Astra released: flagship models now compete on cost per task | Today's AI Digest",
+  "url": "https://zhuanlan.zhihu.com/p/2115266237404128617",
+  "author": "",
+  "gist": "Reposts the official announcement and notes that benchmark conditions follow the company's description."
+ },
+ {
+  "date": "2026-12-21",
+  "story_id": "50899404",
+  "platform": "Zhihu",
+  "zh_title": "刚刚，GPT-6.3 Astra 突袭发布！额度翻 3 倍，今天中午重置",
+  "translation": "Just now, GPT-6.3 Astra surprise release! Quota tripled, reset at noon today",
+  "url": "https://zhuanlan.zhihu.com/p/2114961800097813187",
   "author": "",
   "gist": ""
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "OpenAI 和 Anthropic 找到密码学弱点，却不说是哪一块",
-  "translation": "OpenAI and Anthropic found a weakness in cryptography but will not say which part.",
-  "url": "https://zhuanlan.zhihu.com/p/2113538279379412175",
+  "zh_title": "GPT-6.3 Astra使用指南来了",
+  "translation": "The GPT-6.3 Astra usage guide is here",
+  "url": "https://zhuanlan.zhihu.com/p/2115225494891373059",
   "author": "",
-  "gist": ""
+  "gist": "Summarizes the official guide, including context length and pricing."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
-  "translation": "In a rare joint statement, OpenAI and Anthropic say AI found weaknesses deep in internet cryptography, with no threat for now.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651120022&idx=1&sn=81f0427c32dbdb3b431378eb88c5b86b&chksm=bc212f1da1309d1951c1a004fca73937f567eb8d70098bea7da9151c45883fba5b675b106d78&scene=126",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型，发现互联网密码学弱点",
-  "translation": "OpenAI and Anthropic in a rare joint announcement: unreleased AI models found weaknesses in internet cryptography",
-  "url": "https://zhuanlan.zhihu.com/p/2112988087445997019",
+  "zh_title": "GPT-6.3 Astra 发布！重回巅峰，3 倍使用额度｜深度实测！",
+  "translation": "GPT-6.3 Astra released! Back at the top, triple usage quota | In depth hands-on test",
+  "url": "https://zhuanlan.zhihu.com/p/2115078984044172151",
   "author": "",
-  "gist": "Bottom line first: there is no public evidence that RSA-2048 has been broken by AI."
+  "gist": "Repeats the coding benchmark score against a rival model."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "AI即将攻破加密算法？比特币还能买吗？",
-  "translation": "Is AI about to break encryption? Can I still buy Bitcoin?",
-  "url": "https://zhuanlan.zhihu.com/p/2111854945356072637",
+  "zh_title": "GPT-6.3 Astra 登顶 Vals 工作任务榜，这一代强在哪？",
+  "translation": "GPT-6.3 Astra tops the Vals work task ranking: what is stronger in this generation?",
+  "url": "https://zhuanlan.zhihu.com/p/2115014153094033447",
   "author": "",
-  "gist": ""
+  "gist": "Reports it leading the ranking by about 1.4 points as of December 12."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "Anthropic突然禁止Claude帮人破解加密算法：新规管到什么程度，争议在哪里",
-  "translation": "Anthropic suddenly bars Claude from helping break encryption: how far the rule goes and why it is disputed.",
-  "url": "https://zhuanlan.zhihu.com/p/2114034696707381065",
+  "zh_title": "OpenAI发布GPT-6.3 Astra！首次原生理解音视频 知乎专栏 https://zhuanlan.zhihu.com › ...",
+  "translation": "OpenAI releases GPT-6.3 Astra! First native understanding of audio and video",
+  "url": "https://zhuanlan.zhihu.com/p/2115047280613114406",
   "author": "",
-  "gist": ""
+  "gist": "Says it can keep working for hours, possibly over a day."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "后量子密码详解：量子威胁、AI分析进展与网络测绘",
-  "translation": "Post-quantum cryptography explained: the quantum threat, progress in AI analysis, and how widely it is used",
-  "url": "https://zhuanlan.zhihu.com/p/2113337657656874887",
+  "zh_title": "听懂声音、连干24 小时：GPT-6.3 强在哪，又有哪些水分 知乎专栏 https://zhuanlan.zhihu.com › ...",
+  "translation": "Hears sound and works 24 hours straight: what GPT-6.3 does well and where the hype is",
+  "url": "https://zhuanlan.zhihu.com/p/2115228663188811933",
   "author": "",
-  "gist": "Says several organizations confirm that the new standards now in use have not been broken."
+  "gist": "Notes the release came 24 days after the previous version."
  },
  {
-  "date": "2026-12-15",
-  "story_id": "50826306",
+  "date": "2026-12-21",
+  "story_id": "50899404",
   "platform": "Zhihu",
-  "zh_title": "Michael saylor：比特币量子恐慌是一场成功的营销",
-  "translation": "Michael Saylor: the Bitcoin quantum panic is a successful marketing campaign",
-  "url": "https://www.zhihu.com/pin/2113476185602707759",
+  "zh_title": "斯坦福学生用GPT-6.3 Astra 复原爱泼斯坦碎纸档案，准确性如何？能将其作为司法证据吗？",
+  "translation": "A Stanford student used GPT-6.3 Astra to restore shredded Epstein files: how accurate is it, and can it serve as legal evidence?",
+  "url": "https://www.zhihu.com/question/2117058552049227178",
   "author": "",
-  "gist": "He says there is no credible evidence that quantum computers have broken Bitcoin."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "Zhihu",
-  "zh_title": "美AI三巨头同时发声，破解现代密码体系倒计时？",
-  "translation": "Three US AI giants speak up at once: is the countdown on for modern encryption?",
-  "url": "https://zhuanlan.zhihu.com/p/2114427246903554480",
-  "author": "",
-  "gist": "Tells readers not to panic over viral claims. The real news is that AI is now finding hidden weaknesses by itself."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "Zhihu",
-  "zh_title": "AI密码要闻｜Anthropic禁止Claude用于破解密码学",
-  "translation": "AI cryptography news: Anthropic bans using Claude to break encryption",
-  "url": "https://zhuanlan.zhihu.com/p/2114365518949962954",
-  "author": "",
-  "gist": "Also notes the NSA's denial that it slowed progress, and calls from regulators in Germany and Hong Kong to start moving to new encryption."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-  "translation": "Just now: OpenAI and Anthropic in a rare alliance, as eight giants urge an upgrade of encryption",
-  "url": "https://mp.weixin.qq.com/s/XgDG-CmWVSUsn62PjVrLzw",
-  "author": "",
-  "gist": "The joint statement is only two sentences long."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "美国发警告：AI重大威胁",
-  "translation": "US issues a warning: a major threat from AI",
-  "url": "https://mp.weixin.qq.com/s/g-ffN3-j0Aad2-23bXi0YQ",
-  "author": "",
-  "gist": "Points out that a second, joint statement found no immediate, wide threat."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "OpenAI、Anthropic等8家公司联合声明：加快密码学迁移！",
-  "translation": "OpenAI, Anthropic and six others in a joint statement: speed up the move to new cryptography!",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247623962&idx=1&sn=350d91cbaec1df3bb35ea7f87c35916e&chksm=9666bad3ce70c70c4faba800e3df7851c8def16ee9d20323699070ab3b7f29a22c59cd3a5bc3&scene=126",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？",
-  "translation": "AI's sword of Damocles hangs overhead: is the move to post-quantum encryption now urgent?",
-  "url": "https://mp.weixin.qq.com/s/jwMfb5x2-o3VDJWM5k1XLw",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "WeChat",
-  "zh_title": "出大事了",
-  "translation": "Something big has happened",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjQ4NDk0NA==&chksm=e918bcae5680dcf7b59f4412acc433ff20357b2fef7eddb6d70869584016b24e3c29507973a9&idx=1&mid=2247590680&sn=6075a77b4bd7e1ae41774b9cbad651c0",
-  "author": "",
-  "gist": "Argues that if AI can loosen the theory behind the newest locks, Bitcoin's older lock looks fragile, even though the two use different math."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "Zhihu",
-  "zh_title": "马斯克也听说了：AI疑似攻破RSA，21位密码学大牛紧急集结",
-  "translation": "Even Musk has heard: AI may have cracked RSA, and 21 top cryptographers assemble.",
-  "url": "https://zhuanlan.zhihu.com/p/2110791604063813788",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826306",
-  "platform": "Zhihu",
-  "zh_title": "AI 找到了密码学的裂缝，然后研究这道裂缝的人被挡在了门外",
-  "translation": "AI found a crack in cryptography, and then the people who study that crack were shut out.",
-  "url": "https://zhuanlan.zhihu.com/p/2114656046174294627",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "笑死，硅谷最大的反盗窃斗士，被人翻出了当年的BT下载记录！",
-  "translation": "Hilarious: someone dug up the old torrent records of Silicon Valley's biggest anti-theft crusader.",
-  "url": "https://www.zhihu.com/pin/2114431433091696268",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "WeChat",
-  "zh_title": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
-  "translation": "Rare: the article says Anthropic's CEO admitted approving the pirated download, and publishers want $100 million.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079876&idx=2&sn=5264479a214c363552bd1944fd416439&chksm=859ba2ea134e7bc6914e92470e872ce09a0855a36907b11a2b1402c305688946e252995a2f87&scene=0",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114413536487199262",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119",
-  "author": "",
-  "gist": "The main Zhihu thread on the filing."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "WeChat",
-  "zh_title": "事情要从一桩正在进行的诉讼说起",
-  "translation": "It starts with a lawsuit that is still under way",
-  "url": "https://mp.weixin.qq.com/s/IdNoSSOAPxWrXtLfjXRD8g",
-  "author": "",
-  "gist": "A long read on the filing by three music publishers. It quotes the admissions, and puts the maximum damages over the torrenting claims at more than $107 million."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114370547190649208",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114349164394042872",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114452860947665535",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114372929282642217",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50826766",
-  "platform": "Zhihu",
-  "zh_title": "如何看待诉状披露Dario 亲自批准BT下载盗版书库LibGen",
-  "translation": "What do you make of the filing that says Dario personally approved torrenting the LibGen pirate library?",
-  "url": "https://www.zhihu.com/question/2114315371897436119/answer/2114406441922707477",
-  "author": "",
-  "gist": "One of several answers in this thread. Our search could read the question but not the full answer."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50850418",
-  "platform": "WeChat",
-  "zh_title": "40.9 TB 开源模型，背后只有 39 个做种人：AI 圈开始用 BT 救权重了",
-  "translation": "40.9 TB of open models backed by only 39 seeders: the AI world turns to BitTorrent to save model weights.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjY4NTQ4MA==&mid=2651177407&idx=2&sn=523805c7553e5f1496533f1a515788e1&chksm=81175dfee5347ca7b7c930df3c29accdde2a0911069c951e73f57726ca71ff66284a08a2b852#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50850418",
-  "platform": "WeChat",
-  "zh_title": "AI 模型会消失：OpenFace 用 BitTorrent 建了永久档案馆",
-  "translation": "AI models can disappear: OpenFace built a permanent archive with BitTorrent",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzY4MTMzMTUxMQ==&mid=2247496096&idx=5&sn=ba18ddefcca17d2ec910cdd659a8234a&chksm=f2eeec03f9ef187c2e33efdc6d58931334ed51074b3a7f976b30d8f50740a287cfb5ced11f36#rd",
-  "author": "",
-  "gist": "Hugging Face is not a library, the article says, and makes no promise to preserve anything."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50850418",
-  "platform": "WeChat",
-  "zh_title": "开放权重保卫战｜12月12日AI热点盘点",
-  "translation": "The battle for open weights: AI highlights for December 12",
-  "url": "https://mp.weixin.qq.com/s?__biz=Mzg4ODc2MzkwOQ==&mid=2247501337&idx=1&sn=0c1c122b1b2af16a12772a8cfb766ee6&chksm=ceb2e084a8ffa73abcaf1abf9d900fa36181f59e78b7f3a75497d9c48fedde8827cc6f6b4e52#rd",
-  "author": "",
-  "gist": "The split between open and locked down has spread from legislation to infrastructure."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "WeChat",
-  "zh_title": "Qwen-SVG离大谱，连声音都能Coding了",
-  "translation": "Qwen-SVG is off the charts: now even sound can be coded.",
-  "url": "https://mp.weixin.qq.com/s/i_Aay28_WOHp0T0UdXr-xA",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "Qwen-SVG让代码开始发声：代码原生视觉生成走到哪一步了？",
-  "translation": "Qwen-SVG gives code a voice: how far has code based visual generation come?",
-  "url": "https://zhuanlan.zhihu.com/p/2114526542344855861",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "把图像、文字和声音都写成代码：Qwen-SVG 的多模态统一新范式",
-  "translation": "Writing images, text and sound all as code: a new way to unify different kinds of media.",
-  "url": "https://zhuanlan.zhihu.com/p/2114467725519200842",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "WeChat",
-  "zh_title": "让AI用代码画图，已经不新鲜了",
-  "translation": "Having AI draw with code is nothing new",
-  "url": "https://mp.weixin.qq.com/s/A5XVvEa740XMFSlT1v3KjQ",
-  "author": "",
-  "gist": "But here the characters also move and speak, with subtitles and music, all inside one file."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "WeChat",
-  "zh_title": "来看一个有趣的事情，也是社区讨论的：最近路子越来越野了",
-  "translation": "A fun one that the community is discussing: things are getting wilder",
-  "url": "https://mp.weixin.qq.com/s/B_Dsh7na6829EbAuvwgNpQ",
-  "author": "",
-  "gist": "Explains why code is easier to control and check than pixels or sound waves."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "WeChat",
-  "zh_title": "多模态智能的核心挑战在于模态间的语义对齐",
-  "translation": "The core challenge for multimodal AI is lining up meaning across media",
-  "url": "https://mp.weixin.qq.com/s/HBacdAoyelOsrjnj1Y-Rhw",
-  "author": "",
-  "gist": "Text from the Qwen team's own announcement."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "WeChat",
-  "zh_title": "Qwen-SVG：统一代码表征，码出万形万声",
-  "translation": "Qwen-SVG: one code for every shape and every sound",
-  "url": "https://mp.weixin.qq.com/s/XKpneB2Mma8USrx1Wc4Otw",
-  "author": "",
-  "gist": "The Qwen team's own announcement."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "Qwen-SVG：统一代码表征，码出万形万声",
-  "translation": "Qwen-SVG: one code for every shape and every sound",
-  "url": "https://zhuanlan.zhihu.com/p/2114378436500251260",
-  "author": "",
-  "gist": "The same announcement, posted on Zhihu."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "Qwen-SVG离大谱，连声音都能Coding了",
-  "translation": "Qwen-SVG is off the charts: now even sound can be coded",
-  "url": "https://zhuanlan.zhihu.com/p/2115091758656901617",
-  "author": "",
-  "gist": "Describes a clip where a bear, a campfire, the subtitles and the sound were all written by AI as code."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "通义千问发布Qwen-SVG 多模态生成技术",
-  "translation": "Qwen releases Qwen-SVG, a way to generate several kinds of media",
-  "url": "https://www.zhihu.com/question/2114461225811711395",
-  "author": "",
-  "gist": "A Zhihu thread built on a news report from IT Home."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50837516",
-  "platform": "Zhihu",
-  "zh_title": "阿里通义团队推出Qwen-SVG研究项目",
-  "translation": "Alibaba's Qwen team launches the Qwen-SVG research project",
-  "url": "https://zhuanlan.zhihu.com/p/2115049090979516876",
-  "author": "",
-  "gist": "From an AI news roundup."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889233",
-  "platform": "WeChat",
-  "zh_title": "腾讯云通报HashiCorp：Terraform凭据换了吗？",
-  "translation": "Tencent Cloud warns about HashiCorp: have you rotated your Terraform credentials?",
-  "url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzkyMDIxMg==&mid=2247508544&idx=1&sn=16fb331c831ac1a5670261238448cb8b&chksm=c24495d1f6e39ebf037b1f9b96926a24da83df590eea8b7d69faa0ece246c65cc31aab0ef13e#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889233",
-  "platform": "WeChat",
-  "zh_title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
-  "translation": "HashiCorp hit by a large supply chain attack; official signing credentials may have been stolen.",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298842&idx=1&sn=512892f31682ab04904eef19ac62d675&chksm=bcff7add0647a0578fa8c7b2619f35abacd2be8e8861a40b4025470ab01c236759a2fc586ecc#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889233",
-  "platform": "Zhihu",
-  "zh_title": "【火绒安全周报】雀巢公司疑遭网络攻击/HashiCorp遭供应链攻击",
-  "translation": "Huorong weekly security report: Nestle reportedly hit by a cyberattack; HashiCorp hit by a supply chain attack",
-  "url": "https://zhuanlan.zhihu.com/p/2114712323512348711",
-  "author": "",
-  "gist": "Tells readers to watch for leaked signing credentials."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50889233",
-  "platform": "WeChat",
-  "zh_title": "早安：IBM被曝禁止内部就HashiCorp安全事件进行沟通；保险索赔数据看Waymo安全；OpenAI被曝数学团队仅留两三人",
-  "translation": "Good morning: IBM reportedly bars internal communication about the HashiCorp incident; Waymo safety in insurance data; OpenAI's math team reportedly down to two or three people",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDc4ODM5MQ==&mid=2247485511&idx=1&sn=db2dd5b5f352cac356ef3061b832fd9c&chksm=f0d32dad048154321e4dd2c665238c3def51337c2a95e1cfca84bb1c7832343a7108cf183e8a#rd",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50856761",
-  "platform": "WeChat",
-  "zh_title": "漏洞快报｜12·12：微软 IIS 三弹、NetScaler 六修、Vite 被在野利用",
-  "translation": "Vulnerability bulletin, December 12: three for Microsoft IIS, six fixes for NetScaler, Vite exploited in the wild",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzAxMjE3ODU3MQ==&mid=2650624787&idx=3&sn=47cb52f10937521c01af5f521969a0db&chksm=82e8df09302affcb833a8332e84a28d657e814ffb222cee71b0c1869fefc774fef6d4e1709ec#rd",
-  "author": "",
-  "gist": "Notes the reported death on December 10 and his long public dispute with Microsoft over its disclosure process."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50856761",
-  "platform": "WeChat",
-  "zh_title": "2026年12月12日科技头条",
-  "translation": "Tech headlines for December 12, 2026",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzU2NDk3MDQxMw==&mid=2247484551&idx=1&sn=3f1943d2f6527dad6826a17aeab200ed&chksm=fddffdc54c663efa3920dac3d9d98e7a7fcf8c43dc4f359200faf6ccc9245c7ead5119206fdc#rd",
-  "author": "",
-  "gist": "Carries the news and the blog's warning that recent activity on his accounts is not his."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "Zhihu",
-  "zh_title": "刚刚，OpenAI 截胡 Claude！深夜证明 ABC 猜想，顺手拿下加强版黎曼",
-  "translation": "OpenAI beats Claude to it: a late night proof of the abc conjecture, with a stronger Riemann result on the side.",
-  "url": "https://zhuanlan.zhihu.com/p/2115382674080666658",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼猜想再迎新证明",
-  "translation": "OpenAI posts 12 math papers at once, with 82 pages taking on the abc conjecture.",
-  "url": "https://mp.weixin.qq.com/s/0LPv0xr-U1otonBp-UGexQ",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "WeChat",
-  "zh_title": "震撼，OpenAI扩展黎曼猜想验证全通过！Claude 23分钟验完",
-  "translation": "Stunning: OpenAI's extended Riemann proof passes every check, and Claude finished checking in 23 minutes.",
-  "url": "https://mp.weixin.qq.com/s/SReL8_KLQo3qcVNmtpgIJQ",
-  "author": "",
-  "gist": ""
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "WeChat",
-  "zh_title": "OpenAI 宣称攻克「加强版」黎曼猜想，海外下载国产开源模型要实名了？｜AI Weekly 12.7-12.13",
-  "translation": "OpenAI claims a stronger version of the Riemann hypothesis; will downloading Chinese open models overseas need real names?",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzkwMzYzMTc5NA==&mid=2247526062&idx=1&sn=98c107308c05bdde4daf3e23ca759f1e&chksm=c1efab4cc86c84c7ab1386f8b531f936f6fb552efc3bdddab1410804a57c0ef2ea4e0f7b1a71",
-  "author": "",
-  "gist": "A weekly roundup. It also covers an Anthropic mathematician's claim to have proved the abc conjecture."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "Zhihu",
-  "zh_title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
-  "translation": "A stronger Riemann hypothesis proved by AI! OpenAI drops 12 papers on the holy grail of math, and MIT mathematicians rush to check",
-  "url": "https://zhuanlan.zhihu.com/p/2115388576963761342",
-  "author": "",
-  "gist": "Says OpenAI's version gives an explicit upper bound for the abc conjecture."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "WeChat",
-  "zh_title": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
-  "translation": "OpenAI has new proofs of the Riemann and abc conjectures! 12 papers launch an assault on the crown of mathematics",
-  "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=1&sn=84fb3ff349d83fa38449733703b3f4ec&chksm=f09a125551cca69c4768faeb04c64391266179df021b8c1587f2eef712fb07401528bd455291&scene=0",
-  "author": "",
-  "gist": "Cautions that the results are still being checked, so not all of them can be called solved."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "WeChat",
-  "zh_title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
-  "translation": "Just now: OpenAI claims to crack a major math conjecture, an even bigger surprise than Riemann",
-  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651121316&idx=1&sn=fd1f248088cd04459bd507b7f1267d17&chksm=bc5f5e0aa229f9416cb782e9d537724100f13a0d554273eaede88a8b9bb78ad95fcae69ddf57&scene=0",
-  "author": "",
-  "gist": "Notes that the papers came while rumors about OpenAI's math team being disbanded were still going around."
- },
- {
-  "date": "2026-12-15",
-  "story_id": "50867875",
-  "platform": "Zhihu",
-  "zh_title": "如何看待OpenAI公开ABC猜想和π+e超越性等Lean证明",
-  "translation": "What do you make of OpenAI publishing Lean proofs of the abc conjecture and the transcendence of π+e?",
-  "url": "https://www.zhihu.com/question/2115271410054590485/answer/2115282600105349313",
-  "author": "",
-  "gist": ""
+  "gist": "Describes a computer science student's use of the model on shredded documents."
  }
 ]
